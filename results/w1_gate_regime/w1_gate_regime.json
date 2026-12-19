@@ -1,0 +1,154 @@
+{
+  "generated_by": "scripts/w1_gate_regime.py",
+  "threshold": 0.75,
+  "draws": 3000,
+  "seed": 20261217,
+  "clumped_model": "attractor k=ceil(0.3N) + 10% stray draws",
+  "note": "The frozen gate is not amended here. This measures its size, power and null shape in the regime the real data occupies.",
+  "regimes": [
+    {
+      "regime": "Givetian (as run)",
+      "n": 600,
+      "N": 20,
+      "n_T": 2,
+      "uniform_null_mean": 1.0,
+      "clumped_null_mean": 0.9695,
+      "uniform_q025": 1.0,
+      "clumped_q025": 0.5,
+      "alpha_uniform_null": 0.0,
+      "alpha_clumped_null": 0.0,
+      "p_null_is_spike_at_1": 1.0,
+      "power_5x_underoccupancy": 0.3827
+    },
+    {
+      "regime": "Emsian (as run)",
+      "n": 240,
+      "N": 13,
+      "n_T": 3,
+      "uniform_null_mean": 1.0,
+      "clumped_null_mean": 0.8994,
+      "uniform_q025": 1.0,
+      "clumped_q025": 0.6667,
+      "alpha_uniform_null": 0.0,
+      "alpha_clumped_null": 0.0197,
+      "p_null_is_spike_at_1": 1.0,
+      "power_5x_underoccupancy": 0.777
+    },
+    {
+      "regime": "Eifelian what-if |T|=1",
+      "n": 665,
+      "N": 18,
+      "n_T": 1,
+      "uniform_null_mean": 1.0,
+      "clumped_null_mean": 0.9827,
+      "uniform_q025": 1.0,
+      "clumped_q025": 1.0,
+      "alpha_uniform_null": 0.0,
+      "alpha_clumped_null": 0.0173,
+      "p_null_is_spike_at_1": 1.0,
+      "power_5x_underoccupancy": 0.153
+    },
+    {
+      "regime": "Anisian what-if |T|=1",
+      "n": 96,
+      "N": 19,
+      "n_T": 1,
+      "uniform_null_mean": 0.9943,
+      "clumped_null_mean": 0.6167,
+      "uniform_q025": 1.0,
+      "clumped_q025": 0.0,
+      "alpha_uniform_null": 0.0057,
+      "alpha_clumped_null": 0.0,
+      "p_null_is_spike_at_1": 0.9943,
+      "power_5x_underoccupancy": 0.8083
+    },
+    {
+      "regime": "Hettangian what-if |T|=1",
+      "n": 42,
+      "N": 5,
+      "n_T": 1,
+      "uniform_null_mean": 1.0,
+      "clumped_null_mean": 0.7543,
+      "uniform_q025": 1.0,
+      "clumped_q025": 0.0,
+      "alpha_uniform_null": 0.0,
+      "alpha_clumped_null": 0.0,
+      "p_null_is_spike_at_1": 1.0,
+      "power_5x_underoccupancy": 0.6353
+    },
+    {
+      "regime": "prism/cobalt regime",
+      "n": 89,
+      "N": 144,
+      "n_T": 14,
+      "uniform_null_mean": 0.4621,
+      "clumped_null_mean": 0.3059,
+      "uniform_q025": 0.2143,
+      "clumped_q025": 0.0714,
+      "alpha_uniform_null": 0.012,
+      "alpha_clumped_null": 0.004,
+      "p_null_is_spike_at_1": 0.0,
+      "power_5x_underoccupancy": 0.996
+    }
+  ],
+  "undefined_geometry": [
+    {
+      "regime": "Eifelian",
+      "n": 665,
+      "N": 18,
+      "n_T": 0
+    },
+    {
+      "regime": "Anisian",
+      "n": 96,
+      "N": 19,
+      "n_T": 0
+    },
+    {
+      "regime": "Hettangian",
+      "n": 42,
+      "N": 5,
+      "n_T": 0
+    }
+  ],
+  "real_slices_vs_clumped_null": [
+    {
+      "slice": "Givetian",
+      "n": 600,
+      "N": 20,
+      "n_T": 2,
+      "o_top_observed": 0.5,
+      "clumped_q025": 0.5,
+      "is_gap_under_clumped_null": false
+    },
+    {
+      "slice": "Eifelian",
+      "status": "O_top undefined (|T|=0) - no verdict possible"
+    },
+    {
+      "slice": "Emsian",
+      "n": 240,
+      "N": 13,
+      "n_T": 3,
+      "o_top_observed": 1.0,
+      "clumped_q025": 0.6667,
+      "is_gap_under_clumped_null": false
+    },
+    {
+      "slice": "Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007",
+      "status": "O_top undefined (|T|=0) - no verdict possible"
+    },
+    {
+      "slice": "Earliest Jurassic (Hettangian): Geux 1995",
+      "status": "O_top undefined (|T|=0) - no verdict possible"
+    },
+    {
+      "slice": "Intraspecies Variation (Hettangian): Guex 1995",
+      "status": "O_top undefined (|T|=0) - no verdict possible"
+    },
+    {
+      "slice": "Macellari 1986",
+      "status": "O_top undefined (|T|=0) - no verdict possible"
+    }
+  ]
+}

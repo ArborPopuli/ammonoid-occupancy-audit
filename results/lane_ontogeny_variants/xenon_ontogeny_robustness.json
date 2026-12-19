@@ -1,0 +1,126 @@
+{
+  "closed_rings": {
+    "growth": {
+      "n_specimens": 101,
+      "n_stages": 722,
+      "variance_growth": -0.059370275994862165,
+      "variance_p": 0.9310344827586207,
+      "variance_null95": 0.006278276726131185,
+      "disparity_growth": -0.06288663540854667,
+      "disparity_p": 0.912543728135932,
+      "disparity_null95": 0.012320017329812838
+    },
+    "within_specimen": {
+      "n": 101,
+      "mean": 0.5439102322403709,
+      "ci95": [
+        0.46636490104926837,
+        0.6200345635925995
+      ],
+      "frac_increasing": 1.0
+    }
+  },
+  "single_halves": {
+    "growth": {
+      "n_specimens": 70,
+      "n_stages": 528,
+      "variance_growth": -0.00790820180834513,
+      "variance_p": 0.5397301349325337,
+      "variance_null95": 0.0018145364763443716,
+      "disparity_growth": -0.018497832748185228,
+      "disparity_p": 0.4112943528235882,
+      "disparity_null95": 0.006154754964080488
+    },
+    "within_specimen": {
+      "n": 70,
+      "mean": 0.24920252304284893,
+      "ci95": [
+        0.20911460594872658,
+        0.29014808731864317
+      ],
+      "frac_increasing": 1.0
+    }
+  },
+  "per_genus": {
+    "Dumortieria": {
+      "n": 1,
+      "mean_procrustes_change": 1.1990576807119608,
+      "frac_increasing": 1.0
+    },
+    "Grammoceras": {
+      "n": 46,
+      "mean_procrustes_change": 0.642705624136419,
+      "frac_increasing": 1.0
+    },
+    "Harpoceras": {
+      "n": 25,
+      "mean_procrustes_change": 0.5336227971908822,
+      "frac_increasing": 1.0
+    },
+    "Hildoceras": {
+      "n": 4,
+      "mean_procrustes_change": 0.24859093798670603,
+      "frac_increasing": 1.0
+    },
+    "Leioceras": {
+      "n": 32,
+      "mean_procrustes_change": 0.5543329731213575,
+      "frac_increasing": 1.0
+    },
+    "Lioceratoides": {
+      "n": 1,
+      "mean_procrustes_change": 0.07236455707335827,
+      "frac_increasing": 1.0
+    },
+    "Ludwigia": {
+      "n": 1,
+      "mean_procrustes_change": 0.44154074153001566,
+      "frac_increasing": 1.0
+    },
+    "Merlaites": {
+      "n": 1,
+      "mean_procrustes_change": 0.04360856282803775,
+      "frac_increasing": 1.0
+    },
+    "Osperleioceras": {
+      "n": 1,
+      "mean_procrustes_change": 0.17716570870660023,
+      "frac_increasing": 1.0
+    },
+    "Paroniceras": {
+      "n": 2,
+      "mean_procrustes_change": 0.49240375444534745,
+      "frac_increasing": 1.0
+    },
+    "Pleydellia": {
+      "n": 40,
+      "mean_procrustes_change": 0.6221011063022711,
+      "frac_increasing": 1.0
+    },
+    "Polyplectus": {
+      "n": 3,
+      "mean_procrustes_change": 0.3928627102648696,
+      "frac_increasing": 1.0
+    },
+    "Protogrammoceras": {
+      "n": 2,
+      "mean_procrustes_change": 0.6499100724979996,
+      "frac_increasing": 1.0
+    },
+    "Pseudogrammoceras": {
+      "n": 1,
+      "mean_procrustes_change": 0.19767921533058955,
+      "frac_increasing": 1.0
+    }
+  },
+  "small_adults": {
+    "n": 64,
+    "mean_procrustes_change": 0.5721792611408694,
+    "frac_increasing": 1.0
+  },
+  "large_adults": {
+    "n": 64,
+    "mean_procrustes_change": 0.5968329442688454,
+    "frac_increasing": 1.0
+  }
+}

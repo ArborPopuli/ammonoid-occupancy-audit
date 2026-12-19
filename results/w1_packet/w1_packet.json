@@ -1,0 +1,107 @@
+{
+  "generated_by": "scripts/w1_packet.py",
+  "tuple": {
+    "unit": "one adult morphotype per shell (last whorl index, w >= 1)",
+    "grouping": "stage taken from the ADULT row's own Stage label",
+    "space": "normalised Westermann (U,Th,w) via normalise_UTH",
+    "dimension": "3-D",
+    "lattice": "triangular barycentric simplex, cell centres",
+    "edge": 48,
+    "mask": "margin 0 (tightest hull)",
+    "T_construction": "union of best-k on each objective",
+    "f": 0.1,
+    "proxy": "ProxyParams placeholder (NOT J1/J2)",
+    "alpha": 0.025,
+    "statistic": "exact lower-tail binomial on real |T n occ| counts"
+  },
+  "gate": {
+    "min_specimens": 30,
+    "min_genera": 5
+  },
+  "slices": [
+    {
+      "slice": "Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007",
+      "source": "Appendix D",
+      "n": 96,
+      "N": 267,
+      "k": 27,
+      "absT": 54,
+      "absT_over_N": 0.2022,
+      "layers": 1.12,
+      "n_over_N": 0.36,
+      "occupied_T": 10,
+      "p0": 0.3025,
+      "p": 0.037637,
+      "state": "NO_GAP",
+      "k_crit": 9
+    },
+    {
+      "slice": "Earliest Jurassic (Hettangian): Geux 1995",
+      "source": "Appendix D",
+      "n": 42,
+      "N": 93,
+      "k": 9,
+      "absT": 18,
+      "absT_over_N": 0.1935,
+      "layers": 0.38,
+      "n_over_N": 0.45,
+      "occupied_T": 7,
+      "p0": 0.365,
+      "p": 0.681474,
+      "state": "SLAB (layers <= 1)",
+      "k_crit": 2
+    },
+    {
+      "slice": "Givetian",
+      "source": "Allaire SOM_4",
+      "n": 75,
+      "N": 214,
+      "k": 21,
+      "absT": 42,
+      "absT_over_N": 0.1963,
+      "layers": 0.88,
+      "n_over_N": 0.35,
+      "occupied_T": 7,
+      "p0": 0.2962,
+      "p": 0.042275,
+      "state": "SLAB (layers <= 1)",
+      "k_crit": 6
+    },
+    {
+      "slice": "Eifelian",
+      "source": "Allaire SOM_4",
+      "n": 40,
+      "N": 185,
+      "k": 18,
+      "absT": 36,
+      "absT_over_N": 0.1946,
+      "layers": 0.75,
+      "n_over_N": 0.22,
+      "occupied_T": 3,
+      "p0": 0.1949,
+      "p": 0.060327,
+      "state": "SLAB (layers <= 1)",
+      "k_crit": 2
+    },
+    {
+      "slice": "Emsian",
+      "source": "Allaire SOM_4",
+      "n": 32,
+      "N": 170,
+      "k": 17,
+      "absT": 34,
+      "absT_over_N": 0.2,
+      "layers": 0.71,
+      "n_over_N": 0.19,
+      "occupied_T": 11,
+      "p0": 0.172,
+      "p": 0.991305,
+      "state": "SLAB (layers <= 1)",
+      "k_crit": 1
+    }
+  ],
+  "states": {
+    "NO_GAP": 1,
+    "SLAB (layers <= 1)": 4
+  }
+}

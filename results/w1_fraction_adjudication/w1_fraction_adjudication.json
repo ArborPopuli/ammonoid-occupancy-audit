@@ -1,0 +1,100 @@
+{
+  "generated_by": "scripts/w1_fraction_adjudicate.py",
+  "unit": "adult morphotype per shell (largest dm1), w>=1",
+  "simplex_area": 0.433013,
+  "area_fraction_pct": {
+    "Eifelian": 8.07,
+    "Emsian": 7.15,
+    "Givetian": 9.21
+  },
+  "montecarlo_pct": {
+    "Eifelian": 8.07,
+    "Emsian": 7.15,
+    "Givetian": 9.2
+  },
+  "predicts_N": [
+    {
+      "stage": "Eifelian",
+      "edge": 12,
+      "N_actual": 12,
+      "N_predicted_from_area": 11.62,
+      "abs_error_cells": 0.38,
+      "tolerance_cells": 2.88,
+      "match": true
+    },
+    {
+      "stage": "Eifelian",
+      "edge": 16,
+      "N_actual": 21,
+      "N_predicted_from_area": 20.65,
+      "abs_error_cells": 0.35,
+      "tolerance_cells": 5.12,
+      "match": true
+    },
+    {
+      "stage": "Eifelian",
+      "edge": 32,
+      "N_actual": 82,
+      "N_predicted_from_area": 82.6,
+      "abs_error_cells": 0.6,
+      "tolerance_cells": 20.48,
+      "match": true
+    },
+    {
+      "stage": "Emsian",
+      "edge": 12,
+      "N_actual": 12,
+      "N_predicted_from_area": 10.3,
+      "abs_error_cells": 1.7,
+      "tolerance_cells": 2.88,
+      "match": true
+    },
+    {
+      "stage": "Emsian",
+      "edge": 16,
+      "N_actual": 18,
+      "N_predicted_from_area": 18.31,
+      "abs_error_cells": 0.31,
+      "tolerance_cells": 5.12,
+      "match": true
+    },
+    {
+      "stage": "Emsian",
+      "edge": 32,
+      "N_actual": 73,
+      "N_predicted_from_area": 73.25,
+      "abs_error_cells": 0.25,
+      "tolerance_cells": 20.48,
+      "match": true
+    },
+    {
+      "stage": "Givetian",
+      "edge": 12,
+      "N_actual": 14,
+      "N_predicted_from_area": 13.26,
+      "abs_error_cells": 0.74,
+      "tolerance_cells": 2.88,
+      "match": true
+    },
+    {
+      "stage": "Givetian",
+      "edge": 16,
+      "N_actual": 22,
+      "N_predicted_from_area": 23.57,
+      "abs_error_cells": 1.57,
+      "tolerance_cells": 5.12,
+      "match": true
+    },
+    {
+      "stage": "Givetian",
+      "edge": 32,
+      "N_actual": 95,
+      "N_predicted_from_area": 94.27,
+      "abs_error_cells": 0.73,
+      "tolerance_cells": 20.48,
+      "match": true
+    }
+  ],
+  "all_predict_N_within_1_cell": true,
+  "note": "The simplex-area fraction is resolution-independent and predicts N. Other published bands use other denominators; 16.7-18.8% is not reproducible from the (U,Th) canonical box either (gives 38-54%)."
+}

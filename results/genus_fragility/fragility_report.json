@@ -1,0 +1,494 @@
+{
+  "lane": "genus fragility audit",
+  "seed": 20261217,
+  "n_perm": 2000,
+  "constants": {
+    "K_PRIMARY": 3,
+    "K_SENS": 2,
+    "MIN_PERISTOMES": 6,
+    "N_LDM": 12,
+    "MIN_GENUS_N": 6,
+    "FLOOR_SENS": [
+      4,
+      5,
+      6,
+      8
+    ]
+  },
+  "n_peristomes": 745,
+  "n_specimens": 112,
+  "n_half_only_excluded": 633,
+  "panel_n": 75,
+  "pooled_and_loo": [
+    {
+      "statistic": "D1 procrustes_var",
+      "kind": "dispersion",
+      "subset": "POOLED",
+      "n": 75,
+      "ratio": 0.9670150833574009,
+      "logratio": -0.03354118555597164,
+      "p_expansion": 1.0
+    },
+    {
+      "statistic": "D1 procrustes_var",
+      "kind": "dispersion",
+      "subset": "-Grammoceras",
+      "n": 40,
+      "ratio": 0.9058523345811026,
+      "logratio": -0.09887897233641102,
+      "p_expansion": 1.0,
+      "dropped_n": 35
+    },
+    {
+      "statistic": "D1 procrustes_var",
+      "kind": "dispersion",
+      "subset": "-Harpoceras",
+      "n": 71,
+      "ratio": 0.9842404146787952,
+      "logratio": -0.01588508791153315,
+      "p_expansion": 0.9270364817591205,
+      "dropped_n": 4
+    },
+    {
+      "statistic": "D1 procrustes_var",
+      "kind": "dispersion",
+      "subset": "-Leioceras",
+      "n": 69,
+      "ratio": 1.0057787759326255,
+      "logratio": 0.005762142855439684,
+      "p_expansion": 0.30884557721139433,
+      "dropped_n": 6
+    },
+    {
+      "statistic": "D1 procrustes_var",
+      "kind": "dispersion",
+      "subset": "-Ludwigia",
+      "n": 74,
+      "ratio": 0.9629764878322906,
+      "logratio": -0.037726283024868426,
+      "p_expansion": 1.0,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "D1 procrustes_var",
+      "kind": "dispersion",
+      "subset": "-Paroniceras",
+      "n": 74,
+      "ratio": 0.9638670020511579,
+      "logratio": -0.036801958566815014,
+      "p_expansion": 1.0,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "D1 procrustes_var",
+      "kind": "dispersion",
+      "subset": "-Pleydellia",
+      "n": 49,
+      "ratio": 0.9350836643160961,
+      "logratio": -0.06711927314462138,
+      "p_expansion": 1.0,
+      "dropped_n": 26
+    },
+    {
+      "statistic": "D1 procrustes_var",
+      "kind": "dispersion",
+      "subset": "-Polyplectus",
+      "n": 74,
+      "ratio": 0.9568901640295664,
+      "logratio": -0.04406666524487253,
+      "p_expansion": 1.0,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "D1 procrustes_var",
+      "kind": "dispersion",
+      "subset": "-Protogrammoceras",
+      "n": 74,
+      "ratio": 0.9687227834188555,
+      "logratio": -0.031776793244614084,
+      "p_expansion": 0.9985007496251874,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "D1 procrustes_var",
+      "kind": "dispersion",
+      "subset": "__summary__",
+      "n": 75,
+      "ratio": 0.9670150833574009,
+      "logratio": -0.03354118555597164,
+      "p_expansion": 1.0,
+      "loo_span": 0.10464111519185071,
+      "loo_min": -0.09887897233641102,
+      "loo_max": 0.005762142855439684,
+      "crosses_one": true,
+      "top_driver": "Polyplectus",
+      "top_driver_shift": -0.010525479688900892
+    },
+    {
+      "statistic": "D2 iad_dispersion",
+      "kind": "dispersion",
+      "subset": "POOLED",
+      "n": 75,
+      "ratio": 1.0765986385999957,
+      "logratio": 0.07380666260741253,
+      "p_expansion": 0.3363318340829585
+    },
+    {
+      "statistic": "D2 iad_dispersion",
+      "kind": "dispersion",
+      "subset": "-Grammoceras",
+      "n": 40,
+      "ratio": 1.0224664659594886,
+      "logratio": 0.02221781226937554,
+      "p_expansion": 0.4567716141929036,
+      "dropped_n": 35
+    },
+    {
+      "statistic": "D2 iad_dispersion",
+      "kind": "dispersion",
+      "subset": "-Harpoceras",
+      "n": 71,
+      "ratio": 1.0705414451707027,
+      "logratio": 0.06816454401110697,
+      "p_expansion": 0.35132433783108447,
+      "dropped_n": 4
+    },
+    {
+      "statistic": "D2 iad_dispersion",
+      "kind": "dispersion",
+      "subset": "-Leioceras",
+      "n": 69,
+      "ratio": 1.0216479684201847,
+      "logratio": 0.021416978843142673,
+      "p_expansion": 0.45377311344327836,
+      "dropped_n": 6
+    },
+    {
+      "statistic": "D2 iad_dispersion",
+      "kind": "dispersion",
+      "subset": "-Ludwigia",
+      "n": 74,
+      "ratio": 1.0742924408956638,
+      "logratio": 0.07166225035885967,
+      "p_expansion": 0.32983508245877063,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "D2 iad_dispersion",
+      "kind": "dispersion",
+      "subset": "-Paroniceras",
+      "n": 74,
+      "ratio": 1.0778842326610163,
+      "logratio": 0.07500007586750541,
+      "p_expansion": 0.31634182908545727,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "D2 iad_dispersion",
+      "kind": "dispersion",
+      "subset": "-Pleydellia",
+      "n": 49,
+      "ratio": 1.1135627885499644,
+      "logratio": 0.10756459458529524,
+      "p_expansion": 0.30434782608695654,
+      "dropped_n": 26
+    },
+    {
+      "statistic": "D2 iad_dispersion",
+      "kind": "dispersion",
+      "subset": "-Polyplectus",
+      "n": 74,
+      "ratio": 1.078976281620239,
+      "logratio": 0.07601270421811875,
+      "p_expansion": 0.33233383308345826,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "D2 iad_dispersion",
+      "kind": "dispersion",
+      "subset": "-Protogrammoceras",
+      "n": 74,
+      "ratio": 1.0732422303931763,
+      "logratio": 0.07068418877014798,
+      "p_expansion": 0.3378310844577711,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "D2 iad_dispersion",
+      "kind": "dispersion",
+      "subset": "__summary__",
+      "n": 75,
+      "ratio": 1.0765986385999957,
+      "logratio": 0.07380666260741253,
+      "p_expansion": 0.3363318340829585,
+      "loo_span": 0.08614761574215257,
+      "loo_min": 0.021416978843142673,
+      "loo_max": 0.10756459458529524,
+      "crosses_one": false,
+      "top_driver": "Leioceras",
+      "top_driver_shift": -0.05238968376426986
+    },
+    {
+      "statistic": "D3 cov_trace",
+      "kind": "dispersion",
+      "subset": "POOLED",
+      "n": 75,
+      "ratio": 0.9912703051987628,
+      "logratio": -0.008768021805290809,
+      "p_expansion": 0.4927536231884058
+    },
+    {
+      "statistic": "D3 cov_trace",
+      "kind": "dispersion",
+      "subset": "-Grammoceras",
+      "n": 40,
+      "ratio": 1.1610188343903758,
+      "logratio": 0.14929792514263338,
+      "p_expansion": 0.29235382308845576,
+      "dropped_n": 35
+    },
+    {
+      "statistic": "D3 cov_trace",
+      "kind": "dispersion",
+      "subset": "-Harpoceras",
+      "n": 71,
+      "ratio": 0.9757028386778488,
+      "logratio": -0.024597207496787163,
+      "p_expansion": 0.4867566216891554,
+      "dropped_n": 4
+    },
+    {
+      "statistic": "D3 cov_trace",
+      "kind": "dispersion",
+      "subset": "-Leioceras",
+      "n": 69,
+      "ratio": 0.8873131491143602,
+      "logratio": -0.11955731600759667,
+      "p_expansion": 0.5082458770614693,
+      "dropped_n": 6
+    },
+    {
+      "statistic": "D3 cov_trace",
+      "kind": "dispersion",
+      "subset": "-Ludwigia",
+      "n": 74,
+      "ratio": 0.9871886779104566,
+      "logratio": -0.012894094788134624,
+      "p_expansion": 0.511744127936032,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "D3 cov_trace",
+      "kind": "dispersion",
+      "subset": "-Paroniceras",
+      "n": 74,
+      "ratio": 0.9734710457638492,
+      "logratio": -0.02688719702221311,
+      "p_expansion": 0.49225387306346824,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "D3 cov_trace",
+      "kind": "dispersion",
+      "subset": "-Pleydellia",
+      "n": 49,
+      "ratio": 0.9635757002869864,
+      "logratio": -0.03710422619431556,
+      "p_expansion": 0.5082458770614693,
+      "dropped_n": 26
+    },
+    {
+      "statistic": "D3 cov_trace",
+      "kind": "dispersion",
+      "subset": "-Polyplectus",
+      "n": 74,
+      "ratio": 0.9881387662128062,
+      "logratio": -0.011932139464281406,
+      "p_expansion": 0.4912543728135932,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "D3 cov_trace",
+      "kind": "dispersion",
+      "subset": "-Protogrammoceras",
+      "n": 74,
+      "ratio": 0.9844847775283567,
+      "logratio": -0.015636843157228474,
+      "p_expansion": 0.5082458770614693,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "D3 cov_trace",
+      "kind": "dispersion",
+      "subset": "__summary__",
+      "n": 75,
+      "ratio": 0.9912703051987628,
+      "logratio": -0.008768021805290809,
+      "p_expansion": 0.4927536231884058,
+      "loo_span": 0.2688552411502301,
+      "loo_min": -0.11955731600759667,
+      "loo_max": 0.14929792514263338,
+      "crosses_one": true,
+      "top_driver": "Leioceras",
+      "top_driver_shift": -0.11078929420230586
+    },
+    {
+      "statistic": "L1 isoperimetric",
+      "kind": "location",
+      "subset": "POOLED",
+      "n": 75,
+      "ratio": 0.9705716142211779,
+      "logratio": -0.029870088038127948,
+      "p_expansion": 0.9905047476261869
+    },
+    {
+      "statistic": "L1 isoperimetric",
+      "kind": "location",
+      "subset": "-Grammoceras",
+      "n": 40,
+      "ratio": 0.94490531564726,
+      "logratio": -0.05667055159052142,
+      "p_expansion": 1.0,
+      "dropped_n": 35
+    },
+    {
+      "statistic": "L1 isoperimetric",
+      "kind": "location",
+      "subset": "-Harpoceras",
+      "n": 71,
+      "ratio": 0.971742438075368,
+      "logratio": -0.028664491039415742,
+      "p_expansion": 0.9900049975012494,
+      "dropped_n": 4
+    },
+    {
+      "statistic": "L1 isoperimetric",
+      "kind": "location",
+      "subset": "-Leioceras",
+      "n": 69,
+      "ratio": 0.9679312687626908,
+      "logratio": -0.03259419757074455,
+      "p_expansion": 0.9955022488755623,
+      "dropped_n": 6
+    },
+    {
+      "statistic": "L1 isoperimetric",
+      "kind": "location",
+      "subset": "-Ludwigia",
+      "n": 74,
+      "ratio": 0.9726062324273395,
+      "logratio": -0.027775973026259136,
+      "p_expansion": 0.9930034982508745,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "L1 isoperimetric",
+      "kind": "location",
+      "subset": "-Paroniceras",
+      "n": 74,
+      "ratio": 0.9699862905554676,
+      "logratio": -0.03047334103255822,
+      "p_expansion": 0.9965017491254373,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "L1 isoperimetric",
+      "kind": "location",
+      "subset": "-Pleydellia",
+      "n": 49,
+      "ratio": 0.9870470692612984,
+      "logratio": -0.013037551464576597,
+      "p_expansion": 0.8120939530234883,
+      "dropped_n": 26
+    },
+    {
+      "statistic": "L1 isoperimetric",
+      "kind": "location",
+      "subset": "-Polyplectus",
+      "n": 74,
+      "ratio": 0.970669916162776,
+      "logratio": -0.029768810644106112,
+      "p_expansion": 0.9945027486256871,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "L1 isoperimetric",
+      "kind": "location",
+      "subset": "-Protogrammoceras",
+      "n": 74,
+      "ratio": 0.9725698027132094,
+      "logratio": -0.02781342949649754,
+      "p_expansion": 0.991504247876062,
+      "dropped_n": 1
+    },
+    {
+      "statistic": "L1 isoperimetric",
+      "kind": "location",
+      "subset": "__summary__",
+      "n": 75,
+      "ratio": 0.9705716142211779,
+      "logratio": -0.029870088038127948,
+      "p_expansion": 0.9905047476261869,
+      "loo_span": 0.04363300012594483,
+      "loo_min": -0.05667055159052142,
+      "loo_max": -0.013037551464576597,
+      "crosses_one": false,
+      "top_driver": "Ludwigia",
+      "top_driver_shift": 0.002094115011868812
+    }
+  ],
+  "floor_sensitivity": [
+    {
+      "floor": 4,
+      "n_spec": 101,
+      "Grammoceras": 1.1172574524507002,
+      "Pleydellia": 0.7556719662441133,
+      "Leioceras": 1.0212119437398413,
+      "pooled": 1.0695478752092928
+    },
+    {
+      "floor": 5,
+      "n_spec": 88,
+      "Grammoceras": 0.9380135811793522,
+      "Pleydellia": 0.9339234512711797,
+      "Leioceras": 1.4183086674796852,
+      "pooled": 1.1114131504970821
+    },
+    {
+      "floor": 6,
+      "n_spec": 75,
+      "Grammoceras": 0.9677041710979863,
+      "Pleydellia": 0.6554942108509977,
+      "Leioceras": 2.7335240901423257,
+      "pooled": 1.0765986385999957
+    },
+    {
+      "floor": 8,
+      "n_spec": 43,
+      "Grammoceras": 1.0039731491339188,
+      "Pleydellia": 0.6830924690659711,
+      "Leioceras": NaN,
+      "pooled": 0.9854306170724499
+    }
+  ],
+  "k_sensitivity": [
+    {
+      "K": 2,
+      "n": 75,
+      "ratio": 1.010583945057165,
+      "p": 0.4897551224387806
+    },
+    {
+      "K": 3,
+      "n": 75,
+      "ratio": 1.0765986385999957,
+      "p": 0.3403298350824588
+    }
+  ],
+  "inputs": {
+    "data_example_data.rda": "e262b639b9c4eac3397540345816192386c2162fb8b7dd05659314d9819928ff",
+    "data_example_spec_tab.rda": "3cf4d9129086a26fca830f719679bf5e349d7cbdb9047cdf6e43fd6290cf4171"
+  },
+  "python": "3.12.13",
+  "note": "Both-halves peristomes only; half-rings counted and excluded, never pooled. Isoperimetric is a location statistic on an open arc closed by a chord."
+}

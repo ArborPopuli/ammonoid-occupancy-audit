@@ -1,0 +1,162 @@
+{
+  "generated_by": "scripts/w1_alpha_frame.py",
+  "tenth_frame": "alpha (significance level)",
+  "alpha_sweep_anisian_e48": [
+    {
+      "alpha": 0.005,
+      "p_edge48": 0.037637,
+      "state": "NO_GAP"
+    },
+    {
+      "alpha": 0.01,
+      "p_edge48": 0.037637,
+      "state": "NO_GAP"
+    },
+    {
+      "alpha": 0.025,
+      "p_edge48": 0.037637,
+      "state": "NO_GAP"
+    },
+    {
+      "alpha": 0.05,
+      "p_edge48": 0.037637,
+      "state": "REJECT"
+    },
+    {
+      "alpha": 0.1,
+      "p_edge48": 0.037637,
+      "state": "REJECT"
+    }
+  ],
+  "p_by_slice_and_edge": {
+    "Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007": [
+      {
+        "edge": 12,
+        "N": 19,
+        "p": null,
+        "note": "saturated or too few cells"
+      },
+      {
+        "edge": 16,
+        "N": 33,
+        "p": null,
+        "note": "saturated or too few cells"
+      },
+      {
+        "edge": 24,
+        "N": 70,
+        "p": null,
+        "note": "saturated or too few cells"
+      },
+      {
+        "edge": 32,
+        "N": 121,
+        "absT": 24,
+        "occupied_T": 8,
+        "p": 0.027446
+      },
+      {
+        "edge": 48,
+        "N": 267,
+        "absT": 54,
+        "occupied_T": 10,
+        "p": 0.037637
+      },
+      {
+        "edge": 64,
+        "N": 476,
+        "absT": 96,
+        "occupied_T": 13,
+        "p": 0.141128
+      }
+    ],
+    "Earliest Jurassic (Hettangian): Geux 1995": [
+      {
+        "edge": 12,
+        "N": 5,
+        "p": null,
+        "note": "saturated or too few cells"
+      },
+      {
+        "edge": 16,
+        "N": 10,
+        "p": null,
+        "note": "saturated or too few cells"
+      },
+      {
+        "edge": 24,
+        "N": 24,
+        "p": null,
+        "note": "saturated or too few cells"
+      },
+      {
+        "edge": 32,
+        "N": 39,
+        "p": null,
+        "note": "saturated or too few cells"
+      },
+      {
+        "edge": 48,
+        "N": 93,
+        "absT": 18,
+        "occupied_T": 7,
+        "p": 0.681474
+      },
+      {
+        "edge": 64,
+        "N": 159,
+        "absT": 32,
+        "occupied_T": 9,
+        "p": 0.807426
+      }
+    ],
+    "Intraspecies Variation (Hettangian): Guex 1995": [
+      {
+        "edge": 12,
+        "N": 2,
+        "p": null,
+        "note": "saturated or too few cells"
+      },
+      {
+        "edge": 16,
+        "N": 4,
+        "p": null,
+        "note": "saturated or too few cells"
+      },
+      {
+        "edge": 24,
+        "N": 10,
+        "p": null,
+        "note": "saturated or too few cells"
+      },
+      {
+        "edge": 32,
+        "N": 22,
+        "p": null,
+        "note": "saturated or too few cells"
+      },
+      {
+        "edge": 48,
+        "N": 48,
+        "absT": 10,
+        "occupied_T": 4,
+        "p": 0.374969
+      },
+      {
+        "edge": 64,
+        "N": 84,
+        "absT": 16,
+        "occupied_T": 3,
+        "p": 0.180665
+      }
+    ]
+  },
+  "anisian_edges_below_0_05": 2,
+  "closest": {
+    "edge": 32,
+    "p": 0.027446,
+    "margin_over_frozen": 0.002446
+  },
+  "n_resolutions_compared": 3,
+  "claim": "no rejection at the PRE-REGISTERED alpha = 0.025, not 'no gap'; the frozen value is procedurally correct and must not be re-chosen after seeing p"
+}

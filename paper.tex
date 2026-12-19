@@ -1,0 +1,823 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}   % scalable outline fonts; the default CM bitmap set fails here
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{natbib}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+% NOTE ON PROVENANCE. Every number in this paper is read from a committed JSON
+% or CSV under results/ or data/g0/, produced by a script in scripts/ at the
+% stated seed. Nothing here is recalled, rounded from memory, or illustrative.
+% Where a quantity is NOT measured, the text says so rather than quoting a
+% plausible value; the two such places are flagged in the text itself.
+
+\title{An occupancy test that cannot fail, and a growth axis that does not grow:\\
+negative results and a resource audit for the ammonoid performance landscape}
+
+\author{Kevin Yang\thanks{ORCID 0009-0005-9312-855X. \texttt{corvuxsapiens@outlook.com}.}}
+
+\date{17 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A common programme in functional morphology projects fossil morphology into a
+performance landscape, overlays the shapes that actually evolved, and reads the
+unoccupied high-performance region as evidence of constraint. We attempted that
+programme for ammonoid shells in Westermann (umbilical exposure $U$, whorl
+expansion $w$, thickness ratio $Th$) space, with two objectives (drag minimisation,
+static stability maximisation). Two feasibility filters (neutral buoyancy, shell
+safety factor) were specified in the design. Neither is applied to any specimen:
+no verified 3D source carries wall thickness, septa or soft-tissue mass. One of
+them is now computable as a function. A thin-wall stress analysis, calibrated on
+the finite-element settings of \citet{lemanis2020}, gives the shell safety factor
+as a function of the wall-thickness ratio $t/D$: at $2$ MPa the hoop stress is
+$182.2$ MPa for $t/D = 0.006$ and $36.4$ MPa for $t/D = 0.027$, and against a
+proxy failure strength of $130$ MPa (a \emph{Nautilus} value, not an ammonite
+measurement) the stress safety factor is $0.71$ and $3.57$ respectively. Elastic
+buckling, which is a separate failure mode and much more severe at the thin end,
+gives $0.013$ and $1.59$ without septal support. **These are functions of an
+unmeasured parameter, not filtering results**: no ammonite wall thickness exists
+in this project, so no number here is conditioned on them. The result is a
+negative one, obtained only after four specification defects were found and
+repaired. One further limitation governs the rest: the published performance
+coefficients that should define the top region could not be recovered, so every
+run here uses a documented placeholder scorer. Our claims are therefore about the
+estimator's behaviour, not about ammonoid performance.
+
+The frozen occupancy statistic, the occupied fraction of the top-decile
+performance region $O_{top}$, does not test the hypothesis it was written for. Its
+effective sample size is the number of cells in that region, not the number of
+specimens, so at $n=89$ it can only detect a shortfall of $81\%$ at $80\%$ power,
+and making the grid finer does not help. The frozen top region was also sized in
+the wrong space: it was drawn over all grid cells and then clipped to the feasible
+set, so its realised size was neither a decile nor monotone in resolution, and at
+three of four resolutions no outcome could reach the nominal significance level.
+
+After repair, exactly one slice is simultaneously above the data gate, backed by a
+measured morphospace, and able to produce a non-empty feasible top region. On that
+slice, the Middle Triassic Anisian ($n=96$, 56 genera), we ran the test on the
+construction all four independent analysis lanes converged on: the top region
+restricted to hull-admissible cells, with a size screen requiring that a randomly
+chosen region of the same size reject no more than $2\alpha$ of the time, and a
+clumped-null screen requiring the rejection to survive concentrated occurrence.
+Across two blocks, five grid edges and four proxies --- 40 design cells --- there
+were 8 raw rejections, 4 surviving the size screen, and \textbf{none surviving
+both}. The four survivors fail the clumped screen because its critical count is
+zero, so certifying them would require the region to be exactly empty.
+
+That is the strongest form this null can take on these data, and it is bounded:
+against a twofold shortfall the same cells carry power of only $0.28$--$0.46$, so
+the defensible claim is that the Anisian excludes a shortfall of roughly fourfold or
+more and does not exclude a twofold one. An exact hypergeometric argument shows that
+a randomly chosen performance proxy would find a gap at about the test's own size,
+so the null is a property of the data rather than of the proxies tried. Scan rates
+of $27$--$45\%$ that appear in our working record were measured on constructions the
+analysis lanes themselves later rejected, and we do not report them as a result.
+
+Two further results bound the interpretation. A pre-registered ontogenetic
+prediction failed in the direction opposite to its statement: aperture-shape
+disparity in a 143-specimen Toarcian--Aalenian sample contracts by $4.9\%$
+($p=0.0056$ against the expansion hypothesis), and the one specification that had
+appeared to support expansion is an unidentified estimator whose value swings
+$3.6\times$ with a free choice. An audit of the open record finds that no
+accessible compilation supplies specimen-level shape, age, locality and sampling
+effort together, and that the two halves of that requirement are anti-correlated
+across datasets.
+
+Finally, we show why a result of this kind is so easy to over-report. Every defect
+we repaired was a correct computation read in the wrong frame, and the frames
+number at least ten: coordinate space, dimensionality, grid resolution, lattice
+geometry, top-region construction, performance proxy, the metric and neighbourhood
+of any distance statistic, the null model, the unit of analysis, and the assignment
+rule for specimens that span groups, with the significance level itself as the frame
+that hides because it is a convention. The null model is not innocuous --- on a
+hull-restricted lattice per-cell occupiability spans $0.26$ to $1.83$ times
+uniform, which shifts the expected occupied count of the top region by about $7\%$
+on exactly the quantity a critical value is compared against. No coordinate
+statistic can be quoted without its space, and no grid statistic without the full
+tuple. The headline number is also weaker than it looks, and our first attempt to say why
+was wrong: an internal claim that only two of twenty-eight design cells could have
+rejected confused a margin with a reach bound, and it is withdrawn.
+ Separating truncation from sparsification shows that the estimator is
+monotone in the quantity of interest when specimens are thinned within a fixed
+range, but not when an extreme is removed and the feasible hull contracts with it.
+The instrument can report the occupancy of a sampled envelope; converting that into
+a statement about under-occupation of a performance region requires the two
+construction changes we pre-register and do not test here. We state the design these results license.
+\end{abstract}
+
+\section{Introduction}
+
+The ``unrealised optimal design'' argument holds that a clade's realised
+morphologies may leave high-performance regions of morphospace empty, and that
+this emptiness is evidence of constraint rather than of optimisation
+\citep{leflaec2026}. The argument has a clean structure: parameterise shape,
+score performance across a theoretical grid, rank designs by a multi-objective
+criterion, overlay the fossil record, and test whether the gap is reachable by a
+bounded evolutionary process. Applied to pteraspidomorph armour, it concluded
+that the group retained unrealised functional potential rather than being locked
+out by a hard phenotypic bound \citep{leflaec2026}.
+
+Ammonoids are an attractive target for the same logic. Their shells are external,
+their coiling geometry parameterises naturally into three dimensionless ratios,
+public 3D scans exist, and published performance proxies are available
+\citep{ritterbush2012,hebdon2020,hebdon2022,peterman2022}. Two prior results make
+the question live rather than decorative. Hydrodynamic measures appear to explain
+little of the Triassic--Jurassic morphospace shift \citep{hebdon2022}, and
+stability and drag trade off against each other in a way that makes a single
+scalar optimum inappropriate \citep{peterman2022,tendler2015}. If drag alone does
+not explain the occupation of morphospace, a multi-objective landscape with
+explicit feasibility filters is the natural next test.
+
+This paper reports what happened when we built that test. We did not obtain a
+positive result, and we do not present the negative ones as a finding about
+ammonites. We present them as a finding about the test, because in the course of
+running it we discovered that the statistic we had pre-registered cannot
+distinguish the hypothesis from noise at the sample sizes the fossil record
+offers, that the grid we had frozen cannot represent the morphospace the animals
+actually occupy, and that two of the framing claims we had inherited do not
+survive a check against their sources.
+
+Section~\ref{sec:gate} quantifies the first two problems. Section~\ref{sec:dev}
+reports the pre-registered ontogenetic test and the estimator diagnosis.
+Section~\ref{sec:data} audits the open data record. Section~\ref{sec:discussion}
+states what design these results license.
+
+\section{The occupancy gate cannot answer the question}
+\label{sec:gate}
+
+\subsection{Design as frozen}
+
+The pre-registered design fixed a ternary grid over normalised Westermann
+coordinates at 12 cells per simplex edge (144 cells), a top-decile region $T$
+defined by deterministic performance proxies, and a decision rule in
+which the null-calibrated occupied fraction of $T$ was compared against absolute
+thresholds ($O_{top}\le 0.75$ for GO, $\ge 0.90$ for NO-GO). The statistic is
+$O_{top}$, the fraction of cells in $T$ containing at least one occurrence.
+
+\textbf{A disclosure that governs every number below.} The proxy functions that
+define $T$ were to be the published drag and stability surfaces of Hebdon et al.
+(2022). Those coefficients could not be recovered in closed form from any source
+available to us, and we did not invent them. The runs reported here therefore use a
+documented placeholder scorer: four coordinate rankers over $(U,Th)$, plus a
+sensitivity sweep over seven coefficient configurations. Every verdict in this paper
+is consequently \emph{provisional on the proxy}, and the claim we are entitled to
+make is about the behaviour of the estimator, not about ammonoid performance. This
+is the single largest limitation of the study and it is not repairable by more
+analysis of the present data.
+
+\subsection{Resolution alone flips the verdict}
+
+If morphology carries no performance signal, occurrences scatter across the
+feasible cells and the expected occupied fraction of any fixed region of $M$
+cells is
+\begin{equation}
+\mathbb{E}[O_{top}\mid \text{null}] = 1 - \left(1 - \tfrac{1}{M}\right)^{n},
+\label{eq:null}
+\end{equation}
+independent of which cells $T$ contains. We verified the Monte Carlo harness
+against equation~\eqref{eq:null} to a maximum absolute deviation of $0.0021$ over
+the tested grid, and the harness refuses to report if it disagrees by more than
+$0.01$.
+
+Evaluating equation~\eqref{eq:null} at the specimen counts this project actually
+has shows that the same zero-signal data produces every verdict in the decision
+range (Figure~\ref{fig:gate}a). At $n=89$ the null $O_{top}$ falls from $0.997$ at
+16 cells to $0.294$ at 256 cells, spanning $0.703$ --- roughly five times the
+entire $0.15$ width of the GO/NO-GO window. At the planned 144 cells the null
+value is $0.462$, so the absolute threshold $0.75$ would be exceeded by chance
+rather than by depletion.
+
+\subsection{The statistic's effective sample size is $|T|$, not $n$}
+
+The deeper problem is not the threshold but the estimator. $O_{top}$ is a mean
+over the $|T|$ cells of $T$, so the number of independent Bernoulli trials being
+tested is $|T|$, which does not grow with specimen count. Adding occurrences
+raises expected occupancy rather than adding trials. The consequence is that the
+minimum detectable shortfall at 80\% power stays near $81\%$ as the grid is
+refined from 144 to 2500 cells, and that at $n=89$ the null and a genuine 50\%
+shortfall return the same value of the statistic.
+
+Against the slice sizes available to us --- the largest being 89 specimens, with
+the rest at 96, 59, 50, 46 and 32 --- the minimum detectable shortfall is
+$72$--$95\%$ (Figure~\ref{fig:gate}b). $O_{top}$ can therefore distinguish ``the
+region is essentially vacant'' from ``the region is entirely empty'' and nothing
+in between. A GO obtained from it is not evidence of under-occupation.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figs/fig1_w1_gate.pdf}
+  \caption{The frozen occupancy gate cannot resolve its own hypothesis.
+    (a) Expected occupied fraction of the top-decile region under the null of no
+    performance signal, against grid resolution, at $n=89$. Band is the 95\%
+    interval; shaded regions are the frozen GO and NO-GO zones. The same
+    zero-signal data yields a decisive NO-GO at 16 cells and a decisive GO at 144.
+    (b) Minimum detectable shortfall at 80\% power ($\alpha=0.05$) for the slice
+    sizes this study had; the largest available slice (89 specimens) can only
+    detect an $81\%$ shortfall. Values read from
+    \texttt{data/\allowbreak g0/\allowbreak w1\_null\_calibration.json} and
+    \texttt{data/\allowbreak g0/\allowbreak w1\_power\_analysis.json}, seed 20261217.}
+  \label{fig:gate}
+\end{figure}
+
+\subsection{The grid cannot represent the morphospace}
+
+A 144-cell grid over the full simplex assumes the animals occupy the simplex. They
+do not, but the size of the discrepancy is definition-dependent, and we report the
+adjudication rather than a single number. Three projections of the same 177
+measured specimens give three answers, all correct arithmetic on different spaces:
+the barycentric three-axis simplex ($0.4330=\sqrt{3}/4$, exact) gives Anisian
+$67.4\%$ and Hettangian $23.5\%$; the $(U,Th)$ box $[0,0.52]\times[0,0.68]$ gives
+$72.7\%$ and $22.2\%$; and a per-axis unit square gives $91.6\%$ and $28.0\%$, which
+exceeds $100\%$ in the pooled case because the canonical box is not square and
+per-axis scaling double-counts the aspect ratio
+(\path{notes/w1\_hull\_fraction\_adjudication.md}).
+
+The frozen grid is drawn on $(U,Th)$, so the box is the appropriate denominator.
+The decisive test is not which fraction is larger but which one predicts the
+number of feasible cells the estimator actually sees: cell counts predicted from
+hull area match the measured $N$ to within about one cell across three Devonian
+stages, whereas counts predicted from bounding-box area overshoot by a factor of
+$1.6$--$1.9$. The convex hull is therefore the governing quantity, because the
+estimator's feasible mask \emph{is} a convex hull.
+
+With the unit corrected to specimens rather than whorl rows
+(Section~\ref{sec:unit}), the gated slices span $7.2$--$9.2\%$ of the simplex by
+hull area and $11.7$--$15.7\%$ by bounding box
+(Table~\ref{tab:hull}). A full-simplex 144-cell grid therefore places roughly
+10--13 cells inside the hull of a gated slice, and a top-decile subset of those
+holds $0$--$3$ cells.
+
+\begin{table}[t]
+  \centering
+  \caption{Morphospace extent and the resulting top-region size for the three
+    specimen-unit Devonian stages, after aggregating whorl rows to shells and
+    dropping rows with $w<1$. Hull percentage is the denominator that predicts the
+    observed feasible-cell count; bounding box overpredicts it by
+    $1.6$--$1.9\times$. Read from
+    \texttt{results/w1\_fraction\_adjudication/w1\_fraction\_adjudication.json}.}
+  \label{tab:hull}
+  \begin{tabular}{lrrrrrr}
+    \toprule
+    Stage & $n$ & $N$ & $|T\cap F|$ & Hull \% & bbox \% & State \\
+    \midrule
+    Eifelian & 41 & 12 & \textbf{0} & 8.1 & 11.7 & \textbf{UNDEFINED} \\
+    Givetian & 77 & 14 & \textbf{0} & 9.2 & 15.7 & \textbf{UNDEFINED} \\
+    Emsian   & 32 & 12 & 3          & 7.2 & 13.4 & testable \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Two of the three gated stages have no feasible top-region cell at all, so
+$O_{top}$ does not exist for them. That is a different failure from low power: the
+frozen gate has no output category for it, and reporting it as NO-GO would state a
+result about ammonites that the apparatus never computed.
+
+\subsection{The unit of analysis: whorl rows are not specimens}
+\label{sec:unit}
+
+An earlier version of this analysis counted rows of a Devonian measurement table as
+specimens. They are not. Of 1{,}505 rows, $1{,}387$ carry a whorl suffix in the
+specimen identifier, $843$ ($56.0\%$) duplicate the six measurements of another row
+of the same shell, and stripping the suffix leaves \textbf{150} distinct specimens,
+an inflation of exactly $10.0\times$. At specimen unit the three stages hold
+$41$, $77$ and $32$ shells rather than $665$, $600$ and $240$ (verified two
+independent ways in \path{notes/VERIFY\_allaire\_som4\_units.md}). The stage-level
+slice count survives; a biozone-level count falls from 16 to 2, and
+$69$ of $150$ shells sit in more than one biozone, so biozone occupancy from this
+table is a stratigraphic range assignment rather than a point occurrence.
+
+\subsection{The first real test: zero valid rejections under the converged construction}
+\label{sec:anisian}
+
+After the corrections above, exactly one slice is simultaneously above the frozen
+data gate, backed by a measured Westermann table, and able to produce a non-empty
+feasible top region: the Anisian block ($n=96$, 56 genera, $96/96$ rows with
+$U,Th,w$). We ran the test there, and then ran it again on the construction that all
+four independent analysis lanes converged on after their own retractions:
+$T$ built inside the specimen hull, every $|T|$ cell hull-admissible, with
+$occ_T>0$, and with two pre-specified screens applied.
+
+The screens matter because the raw test is not trustworthy on its own. The first,
+which we call SIZE, requires that a \emph{randomly chosen} region of the same size
+would reject no more than $2\alpha$ of the time; at the coarse edges where
+rejections appear, a random $T$ rejects $2.3$--$6.2\%$ of the time, so the geometry
+is sound there. The second, V7, requires a rejection to survive a clumped null in
+which occurrences are concentrated in a subset of cells rather than spread
+uniformly; under clumping the critical count falls to zero, so a rejection would
+need the region to be exactly empty.
+
+Table~\ref{tab:converged} gives the outcome across two blocks, five grid edges and
+four proxies: 40 design cells, 8 raw rejections, 4 surviving SIZE, and \textbf{none
+surviving both screens}. The four that survive SIZE fail V7 for a specific reason
+--- the clumped critical count is zero, so certifying them would require
+$occ_T=0$ exactly. They are not rejections; they are regions containing almost
+nothing, in a grid coarse enough that nothing is what chance predicts.
+
+\begin{table}[t]
+  \centering
+  \caption{The occupancy test on the construction all four analysis lanes
+    converged on: $T$ restricted to hull-admissible cells, with the SIZE screen
+    (a random same-sized region rejects $\le 2\alpha$ of the time) and V7 (the
+    rejection survives a clumped null, $n_{\mathrm{eff}}=40$). Two blocks, five
+    edges, four proxies. Reproduced from
+    \texttt{scripts/w1\_converged\_test\_}\allowbreak
+    \texttt{all\_screens.py}; the run prints 40 / 8 / 4 / 0 for the four rows
+    below.}
+  \label{tab:converged}
+  \begin{tabular}{lr}
+    \toprule
+    Screen & Design cells \\
+    \midrule
+    Swept (Anisian $\times$ Hettangian, 5 edges, 4 proxies) & 40 \\
+    Raw rejections & 8 \\
+    Passing SIZE & 4 \\
+    \textbf{Passing SIZE and V7} & \textbf{0} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+We reproduce this independently as part of preparing this manuscript: the script
+prints the same four counts, and the four surviving-SIZE cells all have
+$occ_T\in\{2,3,3,4\}$ against expected counts of $8.0$--$8.6$, i.e.\ ratios of
+$0.25$--$0.50$ of expectation, with clumped $k_{\mathrm{crit}}=0$.
+
+The effect this excludes is large, not moderate. Against a genuine doubling of
+occupancy shortfall the same cells carry power of only $0.28$--$0.46$; the
+defensible statement is that the Anisian slice excludes a shortfall of roughly
+$4\times$ or more at power near $0.80$, and does not exclude a $2\times$ shortfall.
+
+One further objection concerns how much a zero can carry, and we report a
+correction we made to it rather than the tidier version. The quantity
+"observed occupied count minus critical count" is a **margin**, not a measure of
+reachability: a cell is reachable whenever the critical count is non-negative, which
+it is throughout this design. An earlier internal claim that twenty-six of
+twenty-eight cells "could not have rejected" was therefore an artefact of reading a
+margin as a reach bound, and it is withdrawn. What survives is the weaker and
+correct statement: the margins are uniformly positive, the smallest is zero, and the
+zero of forty is bounded by its forty trials.
+
+A second part of this paragraph we also report correctly only after a correction. Our
+first version said the estimator is not monotone in gap strength. It is not monotone
+under truncation, but it is monotone under sparsification, which is the case that
+matters for a collection bias. Truncating the low-`Th`
+extreme contracts the hull, and measured occupancy then rises as specimens are
+removed. That is not sparsification. When the extreme is retained and specimens are
+thinned within the range, occupied count falls monotonically: $13.00$, $11.15$,
+$9.25$, $8.20$, $7.65$, $6.55$ as retention falls from $1.00$ to $0.05$, with the
+feasible count moving only $12\%$ across a $19$-fold change in sample size. **The
+estimator is not monotone under truncation; it is monotone under sparsification**,
+and since a realistic collection bias is sparsification (fewer specimens, same
+range), the hypothesis lies inside the estimator's reach.
+
+Two design constraints survive, and they are not the same kind of object. A top
+region thinner than one cell layer cannot be tested, and on our lattice that
+condition is **monotone** in the edge: it holds above roughly 43 cells per edge and
+fails below, so it is a genuine threshold. Whether the critical count has an
+attainable one-sided tail is a **per-cell predicate with no threshold form**, for the
+reason given below; it happened to hold at every edge we sampled above 48 and to fail
+at 32, but two points are not a boundary and we do not report it as one. The one
+quotable row in our packet satisfies both at its own cell, which is all the packet
+requires. An earlier version of this paragraph called the pair a window beginning at
+48 cells per edge; that was a crossing read off a coarse grid and it is withdrawn.
+
+The informativeness condition also cannot be stated as a threshold on the region
+size, and we record this because five successive attempts on this project failed the
+same way. The attainable one-sided tail at the critical count depends on the point
+mass just above it, which resets upward every time the critical count increments. The
+quantity therefore oscillates in the region size, flipping twelve times over the
+range we swept. Any rule of the form "the region must exceed some minimum size" is
+wrong irrespective of the constant, because the underlying function is a step
+function. The check that catches this is sweeping the quantity rather than testing a
+single value, and it is the check we skipped.
+
+Two further checks bound the interpretation. Every performance proxy induces
+\emph{some} $k$-subset of feasible cells as its top region, so the space of all
+possible proxies is the set of all $k$-subsets, and the null distribution of
+$O_{T}$ for a random $T$ is hypergeometric; evaluating that exactly gives
+$P(\text{gap}\mid\text{random }T)=0.015$--$0.032$ against $\alpha=0.025$, so a
+randomly chosen proxy finds a gap about as often as the test's own size allows.
+And a scan across the unfrozen design space does produce rejection rates of
+$27$--$45\%$, but those rates are measured on constructions the analysis lanes
+themselves later rejected as inadmissible; on the converged construction the rate
+is zero. We therefore do not quote a rejection rate as a result.
+
+\subsection{The top region was sized in the wrong space}
+\label{sec:tbug}
+
+The construction above is a correction, and the defect it repairs is worth stating
+because it invalidated every $|T|$ quoted before it. The original rule took
+$k=\mathrm{round}(fM)$ over all $M$ grid cells and then intersected with the
+feasible mask $F$, so
+\begin{equation}
+|T\cap F| = \#\{\text{cells among the global top-}k\text{ that happen to lie in }F\},
+\label{eq:clip}
+\end{equation}
+which is not $fN$, is not monotone in resolution, and is not stable across
+implementations. Measured, it gives $|T\cap F|=4,2,8,27$ at edges $24,32,48,96$ ---
+note the \emph{decrease} from 4 to 2 as the grid is refined, which a rule for ``the
+top decile'' should not do. Because cell occupancy is a discrete statistic, three
+of those four values were small enough that no outcome could reach the nominal
+$\alpha$: the smallest achievable one-sided $p$ is $(1-p_0)^{|T|}$, which was
+$0.202$, $0.054$ and $0.086$ against $\alpha=0.025$. Those three verdicts were
+therefore not null results but tests with no rejecting outcome.
+
+Sizing the region on the feasible cells repairs both problems at once, and the
+no-gap conclusion survives the repair --- which is the point: it no longer rests on
+an unreachable test.
+
+A related degeneracy appears in any attempt to rescue power by widening the top
+region. If $k\ge N$ the top-$k$ on each objective necessarily contains every
+feasible cell, so $|T\cap F|=N$ and $O_{top}$ collapses to occupied-cell density.
+At $f=0.50$ this happens in 5 of 5 tested cases, and the apparent ``gap'' it
+produces measures grid resolution rather than biology. The safe condition is
+$f<N/M$; the frozen $f=0.10$ satisfies it on Anisian with a margin of only
+$0.010$--$0.019$, and the Devonian stages, whose $N/M\approx 0.05$, sit close
+enough to the bound that the decile must be re-checked there before any number is
+quoted.
+
+\subsection{Implementation defects that only real data exposed}
+
+The defects above were invisible under synthetic validation, because every
+synthetic landscape filled the simplex. Three surfaced only on real input, and the
+pattern is worth recording: each was found from a printed table rather than by the
+validation itself. The convex-hull membership test inferred polygon winding from a
+query point, so when every query point lay outside the hull --- the normal case for
+a narrow observed band at coarse resolution --- it silently returned zero feasible
+cells; the fix takes the sign from the polygon's own signed area. The frozen design
+normalises $(U,Th,w)$ to proportions before building the ternary grid, because raw
+$U+Th+w$ ranges from $1.657$ to $2.853$ across 177 measured specimens and is not a
+closed simplex. And the top-region clipping defect
+(Section~\ref{sec:tbug}) was caught by recomputing reachability from published
+$(N,|T|)$ pairs without access to the data or the code.
+
+\section{The developmental axis: a pre-registered failure and an estimator diagnosis}
+\label{sec:dev}
+
+\subsection{Motivation and frozen prediction}
+
+A natural way to deepen an occupancy argument is to ask whether an optimal adult
+form is developmentally reachable: an adult may sit on the performance frontier
+while no feasible growth trajectory from a juvenile form reaches it without
+crossing a low-performance corridor. We pre-registered this axis with a specific
+prediction: that aperture-shape disparity expands through ontogeny, i.e.\ that
+early peristomes occupy a narrower region of aperture-shape space than late ones.
+
+The prediction, the unit of analysis (one peristome), the direction convention
+(orient each half-aperture from the umbilical suture using the specimen's own
+umbilical guide curve), the trajectory-length floor ($n\ge 6$), the comparison
+windows (first three versus last three peristomes), the dispersion statistic
+(trace of the descriptor covariance after joint Procrustes alignment), the null
+(10{,}000 within-specimen sign flips) and a three-valued decision rule were all
+fixed in writing before the evaluation was run once.
+
+\subsection{Result}
+
+On 143 specimens from the AmmoniTools reference collection, aperture-shape
+disparity is \emph{lower} late in ontogeny than early (Table~\ref{tab:p2}). The
+expansion-sided $p$ is $0.9945$; the contraction-sided $p$ is $0.0056$. The null
+median is $1.0002$ with a 95th percentile of $1.0334$, so the machinery is
+centred correctly. Sensitivity at $K=1$ and $K=2$ gives ratios of $0.9232$ and
+$0.9466$, neither crossing into expansion.
+
+\begin{table}[t]
+  \centering
+  \caption{Pre-registered ontogenetic test on 143 specimens with at least six
+    peristomes. Ratios are late/early aperture-shape dispersion. Read from
+    \texttt{results/prereg\_p2/prereg\_p2\_result.json}.}
+  \label{tab:p2}
+  \begin{tabular}{lrrr}
+    \toprule
+    Window & Ratio late/early & $p$ (expansion) & $p$ (contraction) \\
+    \midrule
+    $K=1$ & 0.9232 & 0.9975 & 0.0030 \\
+    $K=2$ & 0.9466 & 0.9950 & 0.0055 \\
+    $K=3$ (primary) & 0.9513 & 0.9945 & 0.0056 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{The specification that appeared to support expansion is unidentified}
+
+An earlier analysis of the same data had reported a $7\%$ expansion at $p=0.043$.
+That result does not survive inspection of its estimator. The statistic used there
+refits a Procrustes alignment separately to the early and late windows, so each
+fit optimises its own consensus and rescales dispersion independently; the ratio
+then reflects the fit rather than the data. Holding the data fixed and varying
+only the window width $K$, that estimator moves from $0.400$ at $K=1$ through
+$0.973$ at $K=2$ to $1.454$ at $K=3$ --- a $3.63\times$ swing across a choice that
+should not matter. The joint-alignment covariance trace, by contrast, gives
+$0.923$, $0.947$ and $0.951$ across the same three settings.
+
+This is offered as a diagnosis, not as a refutation of any particular earlier
+analysis: the estimator is not identified for this contrast, and its output
+should not be reported in either direction.
+
+\subsection{Genus fragility of disparity statistics}
+
+A further caution emerged while attributing the effect. Holding the specimen
+panel fixed and varying only the dispersion formula across four standard
+statistics changes the answer from a $3\%$ contraction to an $8\%$ expansion, and
+the genus identified as ``most influential'' differs across statistics; two of
+the four flip sign under deletion of a single genus. In this dataset the named
+driver is therefore a property of the statistic, not of the animals. Any
+disparity claim built on a panel of this size must report the statistic-dependence
+of its attribution.
+
+\section{The open data record does not support the design}
+\label{sec:data}
+
+The design above requires, per specimen, a shape triple $(U,Th,w)$ or the raw
+measurements to compute it, an age, a locality or formation, and some measure of
+sampling effort. We swept open repositories, journal supplements, monograph
+sources and the Paleobiology Database, and verified each candidate by opening it
+rather than by reading its description.
+
+\subsection{The two halves of the requirement are anti-correlated}
+
+Measurement-complete compilations are taxonomically narrow. The best external
+candidate we verified supplies shape and estimable slices but no locality: 1{,}505
+measurement rows across three Devonian stages, with $(U,Th,w)$ computable from raw
+diameters, but 27 columns containing no geographic field. A second, a
+Dactylioceratid compilation, has exact Westermann coordinates and published
+coverage analysis but only two estimable subchronozones.
+
+Conversely, the taxonomically broad resource has no measurements. The Paleobiology
+Database returns thousands of ammonoid occurrences with locality and collection
+effort across many stages, but exposes no numeric measurement fields through its
+data service, and a genus-level join between its occurrence arm and any measured
+compilation succeeds for only about $10.7\%$ of genera.
+
+\subsection{Two counting artefacts that inflate apparent coverage}
+
+Two of the candidate tables overstate their specimen counts by an order of
+magnitude if read naively. The Devonian compilation's 1{,}505 rows are whorl
+records, not specimens: stripping the whorl suffix leaves 150 distinct shells,
+with $56\%$ of rows duplicating another row of the same specimen. Under a
+specimen-level rule the three-stage result survives, but a biozone-level count
+falls from 16 to 2. A second table reports whorl expansion as the square of the
+linear ratio, which places $41.5\%$ of rows outside the canonical window if used
+directly; the square root of that column is Raup's diameter ratio, not Westermann's
+height ratio, and the two differ by a median of $6.1\%$ on the shells where both
+can be computed.
+
+\subsection{An independent sampling baseline}
+
+A recent curated dataset quantifies the coverage problem directly
+\citep{chakraborty2026}: across 20{,}272 measured specimen records, 5{,}316 species
+and 1{,}900 genera, the share of ammonoid species with at least one measured
+specimen falls from about $76\%$ in the Permian to about $28\%$ in the Cretaceous,
+and the decline persists under equal-occurrence resampling. This is a sampling
+explanation for empty cells that any occupancy analysis must confront before
+invoking constraint, and it is independent of our own compilation.
+
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{What these results do and do not say}
+
+Two design elements are absent from every number here and we state that before
+anything else. The two feasibility filters --- neutral buoyancy and shell safety
+factor --- were specified but not implemented: none of the 3D sources we verified
+carries wall thickness, septa or soft-tissue mass, so neither filter could be
+computed and no result is conditioned on them. And the top region was defined by a
+placeholder scorer rather than the published performance coefficients, which we
+could not recover from any source we hold. Both omissions are limits on the
+instrument, not findings about ammonites.
+
+The occupancy result is a measurement, not a defect. On the one slice where the
+apparatus can run, the Anisian, the answer is that the occupied region is not
+depleted relative to a null in which performance is irrelevant to morphology. What
+the analysis does \emph{not} establish is that a moderate depletion is absent: the
+same cells that exclude a fourfold shortfall at power near $0.80$ carry power of
+only about $0.37$ against a twofold one. The honest summary is a bounded negative,
+not a demonstration of optimum-filling.
+
+One further check bounds the "coordinate association" reading that our working
+record treated as the surviving signal. The association between `Th` and specimen
+count is strong in the Anisian block when bins preserve density
+($\rho=-0.81$ to $-0.89$, $p\le0.02$), but its magnitude depends on the binning
+rule (quantile bins make it undefined by forcing equal counts) and on grid
+resolution ($-0.45$ at a $12\times12$ grid, $-0.21$ at $24\times24$), and it does
+not replicate in the Hettangian block ($-0.36$, $p=0.38$). It is therefore an
+Anisian-specific, binning-dependent observation rather than a property of the
+data-generating process, and we do not report a single number for it
+(\path{notes/VERIFY\_rho\_th\_count.md}).
+
+The four specification defects we repaired are the more transferable result, and
+they share one shape. In each case the quantity was defined in prose and the
+denominator was left implicit: the top region was a ``decile'' of an unspecified
+space, the analysis unit was a ``row'' that turned out to be a whorl rather than a
+shell, the dispersion statistic refitted its alignment separately per window and so
+compared fits rather than data, and the reachability of the significance level was
+never checked against the realised cell count. Three of the four were found by
+someone recomputing from a printed table rather than by the validation attached to
+the code. Synthetic validation was structurally blind to all of them, because its
+landscapes filled the simplex and its cell counts were large.
+
+\subsection{Which quantities may be quoted at all}
+\label{sec:frames}
+
+The defects above are not independent. Across nine retractions in one working
+session, every one was a statistic computed in one frame and read as if it were
+frame-free. The frames we could enumerate number ten: the coordinate space (raw
+versus normalised), the dimensionality of the distance (two or three coordinates),
+the grid resolution, the lattice geometry (rectangular versus triangular), the
+construction of the top region, the choice of performance proxy, the metric and
+neighbourhood size of any distance statistic, the unit of analysis, the rule that
+assigns a specimen to a group when it spans several, and the significance level
+itself. None had been stated beside the numbers it governed, and we do not claim the
+list is complete.
+
+Two of the ten matter more than the others for how results in this area are
+reported. The unit of analysis is not a neutral convention: at whorl unit every one
+of our Devonian slices saturates ($n/N>1$, more occurrence rows than feasible
+cells) and yields no verdict at all, while at adult-morphotype unit the same data
+give estimable cells. And the significance level is the frame that hides because it
+is a statistical convention rather than a modelling choice: with the level frozen
+before occupancy was seen, the Anisian cells do not reject, but the distance to
+threshold depends on the proxy, running from $0.041$ to $0.952$ across five
+defensible proxies at one resolution. A verdict that close to its threshold must be
+reported as ``no rejection at the pre-registered level'', never as ``no gap''.
+
+One further frame deserves separate statement because it is invisible from the
+counts: the null model itself. The closed form
+$\mathbb{E}[O_{top}]=1-(1-1/N)^{n}$ assumes every feasible cell is equally
+occupiable. On a hull-restricted lattice it is not. Sampling points uniformly
+inside the specimen hull and assigning each to its nearest feasible cell gives a
+mean inclusion of exactly $1/N$, as the closed form requires, but per-cell
+inclusion spans $0.26\times$ to $1.83\times$ that value at 96 cells per edge, with
+coefficient of variation rising from $0.10$ to $0.19$ as the grid refines. Boundary
+cells whose centre lies inside the hull but whose area lies mostly outside it are
+systematically under-occupiable.
+
+This propagates into the verdict. At $N=267$ the top region's mean inclusion is
+$0.927$ of uniform, so the expected occupied count under the closed form is
+$16.33$ while under the empirical null it is $15.14$ --- a shift of $-1.2$ cells,
+about $7\%$, on exactly the quantity the critical value is compared against. The
+shift is smaller at coarser grids and vanishes on a lattice whose cells are equal
+in area, which is why it went unnoticed: it is a property of the grid geometry, not
+of the animals.
+
+It is tempting to conclude that a statistic computed from the specimen set
+inherits no frame, since the frames act on the grid. That conclusion is false, and
+we record why, because it was our own first attempt at the rule.
+
+A within-specimen coordinate statistic still needs a coordinate space, and the
+normalisation we used divides each specimen's triple by its own sum
+$(U+Th+w)$, which differs from specimen to specimen. The transformation is
+therefore not a common rescaling: it reorders specimens. Measured on the Anisian
+block, normalising by the per-specimen sum reorders **83 of 96** specimens in $U$,
+**87 of 96** in $Th$ and **92 of 96** in $w$, with rank correlations of
+$0.973$, $0.926$ and $0.702$ respectively. A "median $Th$" is consequently a
+median in one particular space, and no coordinate statistic, not even a rank
+order, is space-free.
+
+A distance-based statistic adds a further frame: the neighbourhood size $k$ and
+the metric. On the Anisian block the association between `Th` and local sampling
+density is $-0.458$ at $k=1$ and decays monotonically to $-0.180$ at $k=94$ in raw
+coordinates, and from $-0.270$ to $-0.046$ in normalised coordinates. At $k$
+approaching $n$ the density approaches a global mean and the association must
+vanish. A quoted uncertainty computed at fixed $k$ (±0.02 in our own working
+record) is therefore far smaller than the spread along the axis that was held
+fixed.
+
+The defensible taxonomy is narrower than "specimen-level". Only counts and labels
+--- $n$, the genus list, a stage name --- carry no biological content and can be
+quoted without a tuple. Coordinate statistics require the space (and the metric,
+if a distance is involved); grid statistics require the full tuple.
+
+Table~\ref{tab:frames} reports the specimen-level summaries, and we verified each
+value independently from the committed table. They are quotable **as descriptions
+of the measured sample in raw coordinates**, which is a weaker claim than
+frame-invariance and the strongest one the data support. By contrast, the
+association between `Th` and specimen count --- which an earlier stage of this
+work treated as the one quantity that survived every retraction --- takes the
+values $-0.45$, $-0.21$ and $-0.85$ depending on grid resolution and binning rule,
+is undefined under quantile binning, and does not replicate in the Hettangian
+block.
+
+\begin{table}[t]
+  \centering
+  \caption{Specimen-level summaries of the measured sample, in raw coordinates.
+    No grid enters them, but they are not frame-free: the space is fixed by
+    construction, and normalising by each specimen's own coordinate sum reorders
+    83--92 of 96 specimens (Section~\ref{sec:frames}).
+    Exact block match; selecting blocks by substring pools the two Hettangian
+    blocks and changes $n$ from 42 to 75. Independently recomputed from
+    \texttt{data/g0/westermann\_appendixD\_example\_datasets.csv}.}
+  \label{tab:frames}
+  \begin{tabular}{lrrrrr}
+    \toprule
+    Block & $n$ & median $U$ & median $Th$ & min $Th$ & max $Th$ \\
+    \midrule
+    Anisian                    & 96 & 0.263 & 0.326 & 0.185 & 0.766 \\
+    Early Hettangian           & 42 & 0.393 & 0.287 & 0.175 & 0.385 \\
+    Intraspecific Hettangian   & 33 & 0.428 & 0.262 & 0.206 & 0.404 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+One grid-free association does survive its own test: in the Anisian block, high-`Th`
+morphospace is sparsely sampled, $\rho=-0.33\pm0.02$ with $z\ge3.0$ across three
+metric and space combinations. It does not replicate in the two smaller blocks,
+which are sign-unstable, so power rather than biology may explain the difference,
+and we claim it for Anisian only. It describes where 96 specimens were collected in
+morphospace; it says nothing about performance.
+
+\subsection{The design these results license}
+
+Four changes are necessary together, and none is sufficient alone. The grid must
+be anchored to the observed hull rather than the full simplex, so that cells are
+spent where specimens exist and the no-extrapolation rule is preserved. The unit
+of analysis must be fixed to the specimen, with whorl rows aggregated to one adult
+morphotype before any shape variable is computed. The top region must be sized on
+the feasible cells, as $k=\mathrm{round}(fN)$, with the saturation condition
+$f<N/M$ checked and reported alongside every result. And every table reporting
+$O_{top}$ must carry the realised $|T|$, the critical count $k_{\mathrm{crit}}$ and
+the smallest achievable one-sided $p$, because a null result and a test that cannot
+reject are otherwise indistinguishable in a column of occupancy values.
+
+Even with all four, power remains the binding constraint on inference. With the
+occurrence-rate statistic, whose effective sample size is $n$, 80\% power to detect
+a $50\%$ shortfall requires about 203 specimens, a $30\%$ shortfall about 638, and
+a $20\%$ shortfall about 1{,}537. The Anisian slice has 96. A study aiming at a
+moderate effect therefore needs several times more measured specimens than the open
+record supplies in any single compilation, or a pre-registered decision to target
+only large effects.
+
+\subsection{Recommendation}
+
+For the developmental axis, we recommend that disparity-through-ontogeny claims be
+pre-registered with the estimator, unit and direction convention fixed, and that
+the statistic-dependence of any genus attribution be reported. The joint-alignment
+covariance trace is identified where the separately-refitted Procrustes variance is
+not.
+
+For the occupancy programme, we recommend reporting the null expectation, the
+observed value, the realised region size and the smallest achievable $p$, together
+with the minimum detectable effect, rather than a binary verdict against absolute
+thresholds. Where the minimum detectable effect exceeds any effect the data could
+plausibly show, the honest report is a bounded negative, stated as such.
+
+\section*{Data and code availability}
+
+All numbers are produced by committed scripts at fixed seeds. The occupancy
+calibration is \path{scripts/w1\_null\_calibration.py}; the power analysis is
+\path{scripts/w1\_power\_analysis.py}; the real-data run is
+\path{scripts/w1\_real\_occupancy.py}; the pre-registered ontogenetic test is
+\path{scripts/prereg\_p2.py} with its specification in
+\path{notes/PREREG\_P2.md}; the genus-fragility audit is
+\path{scripts/genus\_fragility\_audit.py}. Candidate datasets carry per-file
+checksums and licence metadata beside them under \path{data/g0/candidates/}.
+
+\begingroup\raggedright
+\begin{thebibliography}{9}
+
+\bibitem[Chakraborty(2026)]{chakraborty2026}
+Chakraborty, S. 2026. Measured vs.\ recorded ammonoids: a curated Paleobiology
+Database dataset for assessing the temporal coverage of ammonoid measurement data
+(Devonian--Cretaceous). Zenodo. doi:10.5281/zenodo.22957954.
+
+\bibitem[Hebdon et al.(2020)]{hebdon2020}
+Hebdon, N., Ritterbush, K.~A., and Choi, Y. 2020. Computational fluid dynamics
+modelling of fossil ammonoid shells. Palaeontologia Electronica 23:2--20.
+
+\bibitem[Hebdon et al.(2022)]{hebdon2022}
+Hebdon, N., Polly, P.~D., Peterman, D.~J., and Ritterbush, K.~A. 2022. Detecting
+mismatch in functional narratives of animal morphology: a test case with fossils.
+Integrative and Comparative Biology 62:817--828.
+
+\bibitem[Lemanis(2020)]{lemanis2020}
+Lemanis, R. 2020. The ammonite septum is not an adaptation to deep water:
+re-evaluating a centuries-old idea. Proceedings of the Royal Society B
+287:20201919.
+
+\bibitem[Lefla\"ec et al.(2026)]{leflaec2026}
+Lefla\"ec, E., Ballell, A., Sanisidro, O., and Ferr\'on, H.~G. 2026. Unrealized
+optimal designs challenge models of constraint in early vertebrate evolution.
+iScience 29:117992.
+
+\bibitem[Peterman \& Ritterbush(2022)]{peterman2022}
+Peterman, D.~J., and Ritterbush, K.~A. 2022. Stability--maneuverability tradeoffs
+provided diverse functional opportunities to shelled cephalopods. Integrative
+Organismal Biology 4:obac048.
+
+\bibitem[Ritterbush \& Bottjer(2012)]{ritterbush2012}
+Ritterbush, K.~A., and Bottjer, D.~J. 2012. Westermann Morphospace displays
+ammonoid shell shape and hypothetical paleoecology. Paleobiology 38:424--446.
+
+\bibitem[Tendler et al.(2015)]{tendler2015}
+Tendler, A., Mayo, A., and Alon, U. 2015. Evolutionary tradeoffs, Pareto optimality
+and the morphology of ammonite shells. BMC Systems Biology 9:12.
+
+\end{thebibliography}
+\endgroup
+
+\end{document}

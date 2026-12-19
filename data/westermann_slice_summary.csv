@@ -1,0 +1,17 @@
+dataset,slice,n_specimens,n_genera,top_genus,top_genus_n,top_genus_share,estimable_ge30_and_ge5_genera
+Appendix A (monographs),Dienerian,1,1,Heibergites,1,1.0,0
+Appendix A (monographs),Smithian,9,5,Wasatchites,3,0.3333,0
+Appendix A (monographs),Anisian,8,5,Stenopopanoceras,3,0.375,0
+Appendix A (monographs),Carnian,1,1,Trachyceras,1,1.0,0
+Appendix A (monographs),Norian,5,5,Drepanites,1,0.2,0
+Appendix A (monographs),Hettangian,16,8,Psiloceras,7,0.4375,0
+Appendix A (monographs),Sinermurian,4,4,Cenoceras,1,0.25,0
+Appendix A (monographs),Pliensbachian,3,3,Reynesoceras,1,0.3333,0
+Appendix A (monographs),Toarcian,3,2,Pleydellia,2,0.6667,0
+Appendix A (monographs),Aalenian,1,1,Erycites,1,1.0,0
+Appendix A (monographs),Bajocian,2,2,Sonnia,1,0.5,0
+Appendix A (monographs),Bathonian,2,2,Paracephalites,1,0.5,0
+Sheet D examples,Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007,96,56,Gymnotoceras,5,0.0521,1
+Sheet D examples,Earliest Jurassic (Hettangian): Geux 1995,42,21,Discamphiceras,7,0.1667,1
+Sheet D examples,Intraspecies Variation (Hettangian): Guex 1995,33,2,Psiloceras,26,0.7879,0
+Sheet D examples,Macellari 1986,6,1,Anagaudryceras,6,1.0,0

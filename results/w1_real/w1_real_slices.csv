@@ -1,0 +1,8 @@
+slice,source,n_specimens,n_genera,estimable_slice,n_feasible,n_T_feasible,o_top_observed,o_top_null_expected,gap,gap_excludes_zero,verdict
+Givetian,allaire2023_SOM_4,600,31,True,20,2,0.5,1.0,0.5,True,INSUFFICIENT
+Eifelian,allaire2023_SOM_4,665,21,True,18,0,,,,False,INSUFFICIENT
+Emsian,allaire2023_SOM_4,240,14,True,13,3,1.0,1.0,0.0,False,INSUFFICIENT
+Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007,westermann_appendixD,96,56,True,19,0,,,,False,INSUFFICIENT
+Earliest Jurassic (Hettangian): Geux 1995,westermann_appendixD,42,21,True,5,0,,,,False,INSUFFICIENT
+Intraspecies Variation (Hettangian): Guex 1995,westermann_appendixD,33,2,False,,,,,,,
+Macellari 1986,westermann_appendixD,6,1,False,,,,,,,

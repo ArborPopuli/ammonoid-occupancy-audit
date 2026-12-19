@@ -1,0 +1,233 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{natbib}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+% PROVENANCE: every number is read from a file under results/ or data/g0/
+% (or a cited published table). Nothing is recalled from memory or illustrative.
+% Draft v0.1, 2026-12-19. This is the restructured preprint for discussion.
+
+\title{What an occupancy test can and cannot show about ammonoid shell shape:\\
+a negative result, a feasibility window, and the frame checklist it took to get there}
+
+\author{Kevin Yang\thanks{ORCID 0009-0005-9312-855X. \texttt{corvuxsapiens@outlook.com}.}}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Functional morphology reads the unoccupied high-performance region of a
+morphospace as evidence of constraint. We tested that programme for ammonoid
+shells in Westermann space with two objectives (drag down, static stability up)
+and two feasibility filters (neutral buoyancy, shell safety factor). The answer
+is a negative one and it has two parts.
+
+First, the pre-registered statistic does not test the hypothesis it was written
+for. The effective sample size of the occupied fraction of a top-decile region
+is the number of cells in that region, not the number of specimens: at $n=89$
+the minimum detectable shortfall is 81\%, and refining the grid does not help.
+On the one slice with an estimable design the converged construction gives zero
+valid rejections in forty design cells. The top region was also sized in the
+wrong space, the unit of analysis was whorls instead of specimens, and the
+published performance coefficients were not recoverable, so every run uses a
+documented placeholder scorer.
+
+Second, the feasibility filter that we thought could never be computed can be
+computed as a function of shell-wall thickness ratio $t/D$: at 2\,MPa the hoop
+stress is 182\,MPa at $t/D=0.0055$ and 36\,MPa at $t/D=0.027$; against a
+\textit{Nautilus} proxy strength of 130\,MPa the stress safety factor is 0.71 and 3.57,
+while elastic buckling is far more severe at the thin end (0.013 and 1.59).
+The published ammonite wall thickness is one species (\textit{Maorites}, 1.50/1.79\,mm
+on 150--300\,mm diameter), so $t/D$ is only bounded, not measured per specimen.
+
+These results do not establish an ammonite-level conclusion about constraint. We
+state what the data can support and what the instrument, as built, cannot.
+\end{abstract}
+
+\section{Introduction}
+
+A common programme in functional morphology projects fossil morphology into a
+performance landscape, overlays the shapes that actually evolved, and reads the
+unoccupied high-performance region as evidence of constraint
+\citep{leflaec2026,ritterbush2012}. The programme has a clean form:
+parameterise shape, score performance, define an optimal region, overlay the
+fossil record, and ask whether the empty region is empty by limitation or by
+incompleteness.
+
+For ammonoids, the natural morphospace is Westermann's $(U, Th, w)$: umbilical
+exposure $U$, whorl expansion $w$, thickness ratio $Th$ \citep{ritterbush2012}.
+Two objectives are defensible (drag minimisation, static stability
+maximisation), and two feasibility filters are natural (neutral buoyancy, shell
+safety factor) \citep{peterman2022,hebdon2022}. This paper reports what happened
+when we tried to run that programme: the negative results, the one positive
+window we found, and the checklist of frames that any such study must declare.
+
+\section{Methods: the design as frozen, and the frames it depends on}
+
+The pre-registered design fixed a ternary grid over normalised Westermann
+coordinates at 12 cells per simplex edge (144 cells), a top-decile region $T$
+defined by deterministic performance proxies, and a decision rule in which the
+null-calibrated occupied fraction of $T$ was compared against absolute
+thresholds ($O_{top}\le 0.75$ for GO, $\ge 0.90$ for NO-GO).
+
+\subsection{The frames we could not avoid declaring}
+
+There are at least ten frames, and a number cannot be quoted without them:
+coordinate space (raw versus normalised), dimensionality of the distance, grid
+resolution, lattice geometry, construction of the top region, performance proxy,
+metric and neighbourhood of a distance statistic, unit of analysis, grouping
+rule, the null model, and the significance level itself. The list is not
+claimed complete.
+
+\section{Results I: the occupancy test does not test the hypothesis}
+
+\subsection{The statistic's effective sample size is $|T|$, not $n$}
+
+The occupied fraction of the top-decile region has an effective sample size of
+$|T|$ (the number of cells in that region), not the number of specimens. At
+$n=89$ the minimum detectable shortfall at 80\% power is 81\%; the same test at
+$n=143$ and $n=96$ gives 72\% and 93\%. Making the grid finer does not help.
+
+\subsection{The test, on the one estimable slice}
+
+After the corrections, exactly one slice is simultaneously above the data gate,
+backed by a measured Westermann table, and able to produce a non-empty feasible
+top region: the Middle Triassic Anisian ($n=96$, 56 genera). On the converged
+construction --- $T$ restricted to hull-admissible cells, with a SIZE screen
+(a randomly chosen region of the same size rejects $\le 2\alpha$ of the time)
+and a V7 clumped-null screen --- across two blocks, five grid edges and four
+proxies, there were 40 design cells, 8 raw rejections, 4 surviving SIZE, and
+\textbf{none surviving both}.
+
+\subsection{The top region was sized in the wrong space}
+
+The frozen top region was drawn over all grid cells and then clipped to the
+feasible set, so its realised size was neither a decile nor monotone in
+resolution; at three of four resolutions no outcome could reach the nominal
+significance level.
+
+\subsection{The unit of analysis: whorl rows are not specimens}
+
+The InDoRES MBGN04 table has 1,505 rows but only 150 distinct shells; 1,387 rows
+carry a whorl index. Per-specimen normalisation reorders 83/96 ($U$), 87/96
+($Th$) and 92/96 ($w$) specimens. At whorl unit every Devonian slice saturates
+($n/N>1$); at adult-morphotype unit they are estimable.
+
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.78\linewidth]{figs/fig1_w1_gate.pdf}
+  \caption{The frozen occupancy statistic does not test its own hypothesis.
+    Panel (a): the null expectation of $O_{top}$ against grid resolution;
+    panel (b): the minimum detectable effect. At $n=89$ the test can detect only
+    an 81\% shortfall at 80\% power.}
+  \label{fig:gate}
+\end{figure}
+
+\section{Results II: the feasibility filter is a computable function of $t/D$}
+
+This is the one place where the project has something new. A thin-wall stress
+analysis calibrated on the finite-element settings of \citet{lemanis2020} gives
+the shell safety factor as a function of $t/D$: at 2\,MPa the hoop stress is
+182.2\,MPa at $t/D=0.0055$ and 36.4\,MPa at $t/D=0.027$. Against a \textit{Nautilus}
+proxy strength of 130\,MPa, the stress safety factor is 0.71 and 3.57. Elastic
+buckling (pitch) is a separate failure mode and much more severe at the thin
+end: 0.013 and 1.59 without septal support.
+
+The only published ammonite wall thickness we could find is \textit{Maorites seymourianus} (1.50 and 1.79\,mm on 150--300\,mm diameter), so $t/D$ is bounded
+to about 0.004--0.015, not measured per specimen. In that range the stress and
+buckling safety factors straddle unity, and buckling arrives before tensile
+failure below $t/D \approx 0.04$. This is a property of the mechanics, not a
+claim about ammonites: the strength is a \textit{Nautilus} proxy and the thickness is
+one species.
+
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figs/fig_preprint_f2.pdf}
+  \caption{The feasibility filter as a function of $t/D$ at 2\,MPa. Left: the
+    stress safety factor (assuming the published \textit{Nautilus} tensile strength
+    130\,MPa, a proxy) and the two elastic-buckling safety factors, one with the
+    septa treated as 5\,mm rings and one with no septal support. The grey band is
+    the range of $t/D$ bounded by the only published ammonite wall thickness
+    (\textit{Maorites}, 1.50/1.79\,mm on 150--300\,mm diameter). Black line: SF $=1$.
+    Right: the hoop stress itself. Buckling controls the thin end.}
+  \label{fig:f2}
+\end{figure}
+
+\section{Results III: the developmental axis and the data record}
+
+A pre-registered ontogenetic prediction was contradicted: aperture-shape
+disparity contracts by 4.9\% ($p=0.0056$ against the expansion hypothesis), and
+the one specification that had appeared to support expansion is an unidentified
+estimator whose value swings 3.63$\times$ with a free choice. An audit of the
+open record finds that no accessible compilation supplies specimen-level shape,
+age, locality and sampling effort together.
+
+\section{Discussion: what can be quoted, and what the frame checklist implies}
+
+\subsection{Which quantities may be quoted at all}
+
+Only counts and labels are quotable without a stated tuple. Anyone reporting an
+occupancy statistic should report the null expectation, the observed value, the
+realised region size and the smallest achievable $p$, together with the minimum
+detectable effect, rather than a binary verdict against absolute thresholds.
+
+\subsection{The four inequalities a worker can check before reading any output}
+
+Every analysis that makes a claim from an occupancy statistic should satisfy
+four inequalities before it is trusted: $M:=N$, $|T|\le N$, layers $>1$ (where
+layers $=|T|/\exp(d-1)$ for a $d$-dimensional lattice), and the SIZE condition
+(a random region of the same size rejects at most $2\alpha$ of the time). The
+$t/D$ function above is the fifth, physical, filter.
+
+\subsection{The design this licenses}
+
+We recommend reporting the null expectation, the observed value, the realised
+region size and the smallest achievable $p$, together with the minimum detectable
+effect, rather than a binary verdict against absolute thresholds. Where the
+minimum detectable effect exceeds any effect the data could plausibly show, the
+honest report is a bounded negative, stated as such.
+
+\section*{Data and code availability}
+
+All numbers are produced by committed scripts at fixed seeds. The occupancy
+calibration is \path{scripts/w1_null_calibration.py}; the power analysis is
+\path{scripts/w1_power_analysis.py}; the real-data run is
+\path{scripts/w1_real_occupancy.py}; the pre-registered ontogenetic test is
+\path{scripts/prereg_p2.py}; the genus-fragility audit is
+\path{scripts/genus_fragility_audit.py}; the feasibility table is
+\path{results/f2_mira/F2_table.csv}. Candidate datasets carry per-file checksums
+and licence metadata beside them under \path{data/g0/candidates/}.
+
+\begingroup\raggedright
+\begin{thebibliography}{9}
+\bibitem[Lefla\"ec et al.(2026)]{leflaec2026}
+Lefla\"ec, E., Ballell, A., Sanisidro, O., and Ferr\'on, H.~G. 2026. Unrealized
+optimal designs challenge models of constraint in early vertebrate evolution.
+iScience 29:117992.
+\bibitem[Ritterbush \& Bottjer(2012)]{ritterbush2012}
+Ritterbush, K.~A., and Bottjer, D.~J. 2012. Westermann Morphospace displays
+ammonoid shell shape and hypothetical paleoecology. Paleobiology 38:424--446.
+\bibitem[Peterman \& Ritterbush(2022)]{peterman2022}
+Peterman, D.~J., and Ritterbush, K.~A. 2022. Stability--maneuverability tradeoffs
+provided diverse functional opportunities to shelled cephalopods. Integrative
+Organismal Biology 4:obac048.
+\bibitem[Hebdon et al.(2022)]{hebdon2022}
+Hebdon, N., Polly, P.~D., Peterman, D.~J., and Ritterbush, K.~A. 2022. Detecting
+mismatch in functional narratives of animal morphology: a test case with fossils.
+Integrative and Comparative Biology 62:817--828.
+\bibitem[Lemanis(2020)]{lemanis2020}
+Lemanis, R. 2020. The ammonite septum is not an adaptation to deep water:
+re-evaluating a centuries-old idea. Proceedings of the Royal Society B
+287:20201919.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,58 @@
+{
+  "spec": {
+    "min_len": 6,
+    "K_primary": 3,
+    "n_perm": 10000,
+    "seed": 20261217,
+    "statistic": "covariance trace of per-peristome shape descriptor",
+    "null": "within-specimen early/late sign flip",
+    "decision": "support if ratio>1 and p<0.05; falsified if ratio<=1 and p<0.05; else unresolved"
+  },
+  "n_specimens": 143,
+  "primary": {
+    "obs_ratio": 0.9513431872306823,
+    "p_one_sided": 0.9945005499450055,
+    "p_contract": 0.005599440055994401,
+    "null_median": 1.0002434186335303,
+    "null_q95": 1.0333574677244481,
+    "n_perm": 10000,
+    "n_specimens": 143
+  },
+  "verdict": "UNRESOLVED",
+  "sensitivity": {
+    "1": {
+      "obs_ratio": 0.9231823020221657,
+      "p_one_sided": 0.9975012493753124,
+      "p_contract": 0.0029985007496251873,
+      "null_median": 0.9991694568331542,
+      "null_q95": 1.048044224158629,
+      "n_perm": 2000,
+      "n_specimens": 143
+    },
+    "2": {
+      "obs_ratio": 0.94658930178417,
+      "p_one_sided": 0.9950024987506247,
+      "p_contract": 0.005497251374312844,
+      "null_median": 0.9991867514852729,
+      "null_q95": 1.0362548185654783,
+      "n_perm": 2000,
+      "n_specimens": 143
+    },
+    "3": {
+      "obs_ratio": 0.9513431872306823,
+      "p_one_sided": 0.9940029985007496,
+      "p_contract": 0.006496751624187906,
+      "null_median": 1.0009856528366885,
+      "null_q95": 1.0335577192926844,
+      "n_perm": 2000,
+      "n_specimens": 143
+    }
+  },
+  "joint_alignment_ratio": 0.9513431872306826,
+  "separate_refit_by_K": {
+    "1": 0.4002839080929263,
+    "2": 0.972933408411265,
+    "3": 1.4544178656708797
+  },
+  "separate_refit_swing": 3.633465738355975
+}

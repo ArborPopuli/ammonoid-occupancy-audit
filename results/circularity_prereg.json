@@ -1,0 +1,110 @@
+{
+  "prereg": "notes/PREREG_circularity.md",
+  "frozen_parameters": {
+    "SEED": 20261217,
+    "MIN_CLOSED_STAGES": 4,
+    "K_PRIMARY": 2,
+    "N_PERM": 10000,
+    "MIN_SPECIMENS": 30,
+    "ALPHA": 0.01,
+    "unit": "both-halves peristome",
+    "inclusion": "closed rings only",
+    "statistic": "4*pi*A/P^2 with closing chord in both A and P"
+  },
+  "n_specimens": 101,
+  "n_closed_stages": 722,
+  "mean_delta": -0.022126366986193295,
+  "median_delta": -0.017432839065029793,
+  "frac_decreasing": 0.7821782178217822,
+  "sign_test_p": 1.012134755360389e-08,
+  "permutation": {
+    "observed_mean_delta": -0.022126366986193295,
+    "p_one_sided": 9.999000099990002e-05,
+    "null_mean": -1.7741219718799817e-05,
+    "null_sd": 0.0021937070543274536,
+    "null_q05": -0.0036739278469304737
+  },
+  "absolute_iso_early": 0.8496731856951433,
+  "absolute_iso_late": 0.82754681870895,
+  "verdict": "SUPPORTED",
+  "sensitivity": {
+    "K=1": {
+      "mean_delta": -0.024434881447823416,
+      "frac_dec": 0.7227722772277227,
+      "sign_p": 8.635781314660542e-06
+    },
+    "K=3": {
+      "mean_delta": -0.020811827355925752,
+      "frac_dec": 0.7821782178217822,
+      "sign_p": 1.012134755360389e-08
+    },
+    "min_stages=4": {
+      "n": 101,
+      "mean_delta": -0.022126366986193295,
+      "frac_dec": 0.7821782178217822,
+      "sign_p": 1.012134755360389e-08
+    },
+    "min_stages=6": {
+      "n": 75,
+      "mean_delta": -0.022727459715601285,
+      "frac_dec": 0.8,
+      "sign_p": 1.5877990745379465e-07
+    }
+  },
+  "leave_one_genus_out": {
+    "Dumortieria": {
+      "deleted_n": 1,
+      "mean_delta": -0.022542969456304664,
+      "frac_dec": 0.79
+    },
+    "Grammoceras": {
+      "deleted_n": 41,
+      "mean_delta": -0.0291678394708304,
+      "frac_dec": 0.7666666666666667
+    },
+    "Harpoceras": {
+      "deleted_n": 5,
+      "mean_delta": -0.02187040240792938,
+      "frac_dec": 0.78125
+    },
+    "Leioceras": {
+      "deleted_n": 16,
+      "mean_delta": -0.021423509988366823,
+      "frac_dec": 0.8117647058823529
+    },
+    "Ludwigia": {
+      "deleted_n": 1,
+      "mean_delta": -0.021876452841059706,
+      "frac_dec": 0.78
+    },
+    "Paroniceras": {
+      "deleted_n": 1,
+      "mean_delta": -0.022663760800664054,
+      "frac_dec": 0.79
+    },
+    "Pleydellia": {
+      "deleted_n": 32,
+      "mean_delta": -0.01733510744304161,
+      "frac_dec": 0.7536231884057971
+    },
+    "Polyplectus": {
+      "deleted_n": 2,
+      "mean_delta": -0.02159997311832527,
+      "frac_dec": 0.7777777777777778
+    },
+    "Protogrammoceras": {
+      "deleted_n": 1,
+      "mean_delta": -0.022267439408293566,
+      "frac_dec": 0.78
+    },
+    "Pseudogrammoceras": {
+      "deleted_n": 1,
+      "mean_delta": -0.021726582391112085,
+      "frac_dec": 0.78
+    }
+  },
+  "published_value_superseded": {
+    "mean_delta": -0.0966,
+    "status": "WITHDRAWN \u2014 computed with area closed but perimeter open; iso reached 1.91, impossible for a simple closed curve"
+  }
+}

@@ -1,0 +1,364 @@
+{
+ "note": "n=5 descriptive only; no inference",
+ "models": [
+  {
+   "model": "Smooth",
+   "Aorn_over_Wh": 0.0,
+   "theta_orn_deg": null,
+   "Ic": 0.0,
+   "BCL_deg": 243.8,
+   "Phi_pct": 91.4,
+   "theta_a_deg": 87.0,
+   "Vwd_cm3": 909.0,
+   "mtotal_g": 931.7,
+   "mass_surplus_g": 0.0,
+   "DBM_mm": 4.27,
+   "St": 0.044,
+   "Ap_cm2": 90.0,
+   "I_animal_kgm2": 0.003,
+   "vacuum_period_s": 1.75,
+   "gamma_full": 0.1442,
+   "omega_full": 3.557,
+   "theta0_full": 56.76,
+   "R2_full": 0.9343,
+   "gamma_half": 0.109,
+   "omega_half": 2.538,
+   "zeta_full": 0.02026989035704245,
+   "zeta_half": 0.021473601260835307,
+   "amp_ratio_1period_full": 0.8803940837501619,
+   "Cd_17p5cm_0.25BLs": 0.425,
+   "Cd_17p5cm_0.5BLs": 0.378,
+   "Cd_17p5cm_1.0BLs": 0.443,
+   "Cd_17p5cm_2.0BLs": 0.437,
+   "Cd_3p5cm_0.25BLs": 0.894,
+   "Cd_3p5cm_0.5BLs": 0.868,
+   "Cd_3p5cm_1.0BLs": 0.895,
+   "Cd_3p5cm_2.0BLs": 0.906
+  },
+  {
+   "model": "Fine",
+   "Aorn_over_Wh": 0.011,
+   "theta_orn_deg": 2.0,
+   "Ic": 0.0611,
+   "BCL_deg": 243.8,
+   "Phi_pct": 98.3,
+   "theta_a_deg": 86.9,
+   "Vwd_cm3": 915.0,
+   "mtotal_g": 937.8,
+   "mass_surplus_g": 0.0,
+   "DBM_mm": 4.62,
+   "St": 0.048,
+   "Ap_cm2": 91.5,
+   "I_animal_kgm2": 0.00306,
+   "vacuum_period_s": 1.76,
+   "gamma_full": 0.1435,
+   "omega_full": 3.54,
+   "theta0_full": 55.79,
+   "R2_full": 0.9626,
+   "gamma_half": 0.1144,
+   "omega_half": 2.576,
+   "zeta_full": 0.020268361581920902,
+   "zeta_half": 0.022204968944099377,
+   "amp_ratio_1period_full": 0.8804025456984917,
+   "Cd_17p5cm_0.25BLs": 0.413,
+   "Cd_17p5cm_0.5BLs": 0.386,
+   "Cd_17p5cm_1.0BLs": 0.425,
+   "Cd_17p5cm_2.0BLs": 0.461,
+   "Cd_3p5cm_0.25BLs": 0.869,
+   "Cd_3p5cm_0.5BLs": 0.836,
+   "Cd_3p5cm_1.0BLs": 0.859,
+   "Cd_3p5cm_2.0BLs": 0.882
+  },
+  {
+   "model": "Medium",
+   "Aorn_over_Wh": 0.0495,
+   "theta_orn_deg": 9.0,
+   "Ic": 1.24,
+   "BCL_deg": 243.8,
+   "Phi_pct": 101.8,
+   "theta_a_deg": 86.9,
+   "Vwd_cm3": 936.3,
+   "mtotal_g": 962.4,
+   "mass_surplus_g": 2.7,
+   "DBM_mm": 4.77,
+   "St": 0.049,
+   "Ap_cm2": 95.9,
+   "I_animal_kgm2": 0.00319,
+   "vacuum_period_s": 1.77,
+   "gamma_full": 0.215,
+   "omega_full": 3.494,
+   "theta0_full": 54.24,
+   "R2_full": 0.9444,
+   "gamma_half": 0.1664,
+   "omega_half": 2.532,
+   "zeta_full": 0.030767029192902116,
+   "zeta_half": 0.032859399684044235,
+   "amp_ratio_1period_full": 0.8241468839921046,
+   "Cd_17p5cm_0.25BLs": 0.398,
+   "Cd_17p5cm_0.5BLs": 0.355,
+   "Cd_17p5cm_1.0BLs": 0.399,
+   "Cd_17p5cm_2.0BLs": 0.418,
+   "Cd_3p5cm_0.25BLs": 0.857,
+   "Cd_3p5cm_0.5BLs": 0.822,
+   "Cd_3p5cm_1.0BLs": 0.844,
+   "Cd_3p5cm_2.0BLs": 0.861
+  },
+  {
+   "model": "Coarse",
+   "Aorn_over_Wh": 0.099,
+   "theta_orn_deg": 18.0,
+   "Ic": 4.95,
+   "BCL_deg": 243.8,
+   "Phi_pct": 101.6,
+   "theta_a_deg": 86.5,
+   "Vwd_cm3": 964.0,
+   "mtotal_g": 990.6,
+   "mass_surplus_g": 2.5,
+   "DBM_mm": 4.85,
+   "St": 0.049,
+   "Ap_cm2": 101.4,
+   "I_animal_kgm2": 0.00334,
+   "vacuum_period_s": 1.78,
+   "gamma_full": 0.351,
+   "omega_full": 3.394,
+   "theta0_full": 55.95,
+   "R2_full": 0.9305,
+   "gamma_half": 0.2646,
+   "omega_half": 2.425,
+   "zeta_full": 0.05170889805539186,
+   "zeta_half": 0.05455670103092784,
+   "amp_ratio_1period_full": 0.7222876463110232,
+   "Cd_17p5cm_0.25BLs": 0.413,
+   "Cd_17p5cm_0.5BLs": 0.384,
+   "Cd_17p5cm_1.0BLs": 0.44,
+   "Cd_17p5cm_2.0BLs": 0.443,
+   "Cd_3p5cm_0.25BLs": 0.882,
+   "Cd_3p5cm_0.5BLs": 0.843,
+   "Cd_3p5cm_1.0BLs": 0.87,
+   "Cd_3p5cm_2.0BLs": 0.887
+  },
+  {
+   "model": "Very coarse",
+   "Aorn_over_Wh": 0.198,
+   "theta_orn_deg": 36.0,
+   "Ic": 19.8,
+   "BCL_deg": 243.8,
+   "Phi_pct": 98.4,
+   "theta_a_deg": 85.3,
+   "Vwd_cm3": 1023.5,
+   "mtotal_g": 1049.1,
+   "mass_surplus_g": 0.0,
+   "DBM_mm": 4.98,
+   "St": 0.049,
+   "Ap_cm2": 111.9,
+   "I_animal_kgm2": 0.00367,
+   "vacuum_period_s": 1.82,
+   "gamma_full": 0.386,
+   "omega_full": 3.363,
+   "theta0_full": 52.57,
+   "R2_full": 0.9154,
+   "gamma_half": 0.3242,
+   "omega_half": 2.478,
+   "zeta_full": 0.05738923580136783,
+   "zeta_half": 0.06541565778853914,
+   "amp_ratio_1period_full": 0.6968518286168793,
+   "Cd_17p5cm_0.25BLs": 0.494,
+   "Cd_17p5cm_0.5BLs": 0.471,
+   "Cd_17p5cm_1.0BLs": 0.488,
+   "Cd_17p5cm_2.0BLs": 0.487,
+   "Cd_3p5cm_0.25BLs": 1.02,
+   "Cd_3p5cm_0.5BLs": 0.988,
+   "Cd_3p5cm_1.0BLs": 1.014,
+   "Cd_3p5cm_2.0BLs": 1.032
+  }
+ ],
+ "trends": {
+  "Aorn_over_Wh": {
+   "spearman_rho_vs_coarseness": 1.0,
+   "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "values": [
+    0.0,
+    0.011,
+    0.0495,
+    0.099,
+    0.198
+   ]
+  },
+  "Ic": {
+   "spearman_rho_vs_coarseness": 1.0,
+   "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "values": [
+    0.0,
+    0.0611,
+    1.24,
+    4.95,
+    19.8
+   ]
+  },
+  "St": {
+   "spearman_rho_vs_coarseness": 1.0,
+   "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "values": [
+    0.044,
+    0.048,
+    0.049,
+    0.049,
+    0.049
+   ]
+  },
+  "DBM_mm": {
+   "spearman_rho_vs_coarseness": 1.0,
+   "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "values": [
+    4.27,
+    4.62,
+    4.77,
+    4.85,
+    4.98
+   ]
+  },
+  "Ap_cm2": {
+   "spearman_rho_vs_coarseness": 1.0,
+   "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "values": [
+    90.0,
+    91.5,
+    95.9,
+    101.4,
+    111.9
+   ]
+  },
+  "gamma_full": {
+   "spearman_rho_vs_coarseness": 0.9,
+   "ranks": [
+    2,
+    1,
+    3,
+    4,
+    5
+   ],
+   "values": [
+    0.1442,
+    0.1435,
+    0.215,
+    0.351,
+    0.386
+   ]
+  },
+  "zeta_full": {
+   "spearman_rho_vs_coarseness": 0.9,
+   "ranks": [
+    2,
+    1,
+    3,
+    4,
+    5
+   ],
+   "values": [
+    0.02026989035704245,
+    0.020268361581920902,
+    0.030767029192902116,
+    0.05170889805539186,
+    0.05738923580136783
+   ]
+  },
+  "Cd_17p5cm_0.25BLs": {
+   "spearman_rho_vs_coarseness": 0.3,
+   "ranks": [
+    4,
+    2,
+    1,
+    3,
+    5
+   ],
+   "values": [
+    0.425,
+    0.413,
+    0.398,
+    0.413,
+    0.494
+   ]
+  },
+  "Cd_17p5cm_1.0BLs": {
+   "spearman_rho_vs_coarseness": 0.3,
+   "ranks": [
+    4,
+    2,
+    1,
+    3,
+    5
+   ],
+   "values": [
+    0.443,
+    0.425,
+    0.399,
+    0.44,
+    0.488
+   ]
+  },
+  "Cd_3p5cm_0.25BLs": {
+   "spearman_rho_vs_coarseness": 0.3,
+   "ranks": [
+    4,
+    2,
+    1,
+    3,
+    5
+   ],
+   "values": [
+    0.894,
+    0.869,
+    0.857,
+    0.882,
+    1.02
+   ]
+  },
+  "vacuum_period_s": {
+   "spearman_rho_vs_coarseness": 1.0,
+   "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "values": [
+    1.75,
+    1.76,
+    1.77,
+    1.78,
+    1.82
+   ]
+  }
+ }
+}

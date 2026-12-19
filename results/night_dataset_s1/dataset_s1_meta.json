@@ -1,0 +1,78 @@
+{
+ "source_zip": "data/g0/candidates/zenodo/15415736_ornament_dataset/Ammonoid_Ornamentation_SI_FINAL_V3.zip",
+ "picked_entry": "Ammonoid_Ornamentation_SI_FINAL_V3/Dataset S1 - ornamentation measurements/DatasetS1_OrnamentationMeasurements_FINAL(V3).xlsx",
+ "shape": [
+  186,
+  15
+ ],
+ "columns": [
+  "Source",
+  "Specimen#",
+  "Period",
+  "Family",
+  "Species",
+  "Measured with",
+  "U%",
+  "W%",
+  "Th%",
+  "Unnamed: 9",
+  "Ave AMP/Wh",
+  "Std AMP/Wh",
+  "Ave Spacing \n(degrees)",
+  "Std Spacing",
+  "Coarseness Index"
+ ],
+ "head": [
+  {
+   "Source": "YPM",
+   "Specimen#": "YPM IP 253850",
+   "Period": "Jurassic",
+   "Family": "Cardioceratidae",
+   "Species": "Amoeboceras serratum",
+   "Measured with": "calipers/depth gauge/ImageJ",
+   "U%": "0.31899613860737",
+   "W%": "0.4059249125924052",
+   "Th%": "0.2750789488002249",
+   "Unnamed: 9": NaN,
+   "Ave AMP/Wh": "0.02231627315280726",
+   "Std AMP/Wh": "0.0041591046042367946",
+   "Ave Spacing \n(degrees)": "7.0854",
+   "Std Spacing": "0.6102403624802281",
+   "Coarseness Index": "0.0004392214494358349"
+  },
+  {
+   "Source": "YPM",
+   "Specimen#": "YPM IP 523864",
+   "Period": "Jurassic",
+   "Family": "Liparoceratidae",
+   "Species": "Oistoceras figulinum",
+   "Measured with": "calipers/depth gauge/ImageJ",
+   "U%": "0.5928976922446764",
+   "W%": "0.3054439791783134",
+   "Th%": "0.10165832857701011",
+   "Unnamed: 9": NaN,
+   "Ave AMP/Wh": "0.09177541571588595",
+   "Std AMP/Wh": "0.008582234039726815",
+   "Ave Spacing \n(degrees)": "14.886599999999998",
+   "Std Spacing": "1.6524543261464137",
+   "Coarseness Index": "0.0037950663988780766"
+  },
+  {
+   "Source": "YPM",
+   "Specimen#": "YPM IP 253849",
+   "Period": "Jurassic",
+   "Family": "Hildoceratidae",
+   "Species": "Eleganticeras elegans",
+   "Measured with": "calipers/depth gauge/ImageJ",
+   "U%": "0.4089569558880613",
+   "W%": "0.42539369723705484",
+   "Th%": "0.16564934687488383",
+   "Unnamed: 9": NaN,
+   "Ave AMP/Wh": "0.020285940677114943",
+   "Std AMP/Wh": "0.005926988271022959",
+   "Ave Spacing \n(degrees)": "7.101999999999999",
+   "Std Spacing": "1.0090956347145792",
+   "Coarseness Index": "0.0004001965296913064"
+  }
+ ]
+}

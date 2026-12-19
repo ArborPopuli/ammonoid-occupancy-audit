@@ -1,0 +1,161 @@
+{
+  "frozen_parameters": {
+    "N_RESAMPLE": 64,
+    "N_BINS": 4,
+    "N_PERM": 10000,
+    "N_BOOT": 2000,
+    "SEED": 20261217,
+    "EARLY_FRAC": 0.25,
+    "LATE_FRAC": 0.25,
+    "MIN_STAGES": 4
+  },
+  "integrity": {
+    "specimens_spec_tab": 162,
+    "specimens_landmarks": 162,
+    "aperture_curves_landmarks": 2228,
+    "aperture_curves_curve_info": 2123,
+    "genera": 14,
+    "curve_types": {
+      "R": 1084,
+      "L": 1039,
+      "U": 267,
+      "V": 162
+    }
+  },
+  "P2a_within_specimen": {
+    "n_specimens": 160,
+    "mean_procrustes_change": 0.5757295252176894,
+    "mean_procrustes_change_ci95": [
+      0.5141034990394128,
+      0.6344032749869715
+    ],
+    "sign_test_p_two_sided": 1.3684555315672042e-48,
+    "n_specimens_increasing": 160,
+    "n_specimens_total": 160,
+    "median_procrustes_change": 0.5732010423431697
+  },
+  "P2b_pooled_disparity": {
+    "bin_disparity": {
+      "0": 0.7290843038631087,
+      "1": 0.7416543761660217,
+      "2": 0.7479244102243503,
+      "3": 0.7583616335515512
+    },
+    "bin_n": {
+      "0": 160,
+      "1": 160,
+      "2": 160,
+      "3": 160
+    },
+    "bin_genera": {
+      "0": {
+        "Harpoceras": 25,
+        "Hildoceras": 4,
+        "Pleydellia": 40,
+        "Grammoceras": 46,
+        "Leioceras": 32,
+        "Dumortieria": 1,
+        "Ludwigia": 1,
+        "Polyplectus": 3,
+        "Lioceratoides": 1,
+        "Merlaites": 1,
+        "Protogrammoceras": 2,
+        "Osperleioceras": 1,
+        "Pseudogrammoceras": 1,
+        "Paroniceras": 2
+      },
+      "1": {
+        "Harpoceras": 25,
+        "Hildoceras": 4,
+        "Pleydellia": 40,
+        "Grammoceras": 46,
+        "Leioceras": 32,
+        "Dumortieria": 1,
+        "Ludwigia": 1,
+        "Polyplectus": 3,
+        "Lioceratoides": 1,
+        "Merlaites": 1,
+        "Protogrammoceras": 2,
+        "Osperleioceras": 1,
+        "Pseudogrammoceras": 1,
+        "Paroniceras": 2
+      },
+      "2": {
+        "Harpoceras": 25,
+        "Hildoceras": 4,
+        "Pleydellia": 40,
+        "Grammoceras": 46,
+        "Leioceras": 32,
+        "Dumortieria": 1,
+        "Ludwigia": 1,
+        "Polyplectus": 3,
+        "Lioceratoides": 1,
+        "Merlaites": 1,
+        "Protogrammoceras": 2,
+        "Osperleioceras": 1,
+        "Pseudogrammoceras": 1,
+        "Paroniceras": 2
+      },
+      "3": {
+        "Harpoceras": 25,
+        "Hildoceras": 4,
+        "Pleydellia": 40,
+        "Grammoceras": 46,
+        "Leioceras": 32,
+        "Dumortieria": 1,
+        "Ludwigia": 1,
+        "Polyplectus": 3,
+        "Lioceratoides": 1,
+        "Merlaites": 1,
+        "Protogrammoceras": 2,
+        "Osperleioceras": 1,
+        "Pseudogrammoceras": 1,
+        "Paroniceras": 2
+      }
+    },
+    "growth_statistic": {
+      "statistic": "var(last bin) - var(first bin), within-specimen label-shuffle null",
+      "n_perm": 10000,
+      "observed_variance_growth": -0.0017374799025758891,
+      "observed_disparity_growth": 0.029277329688442433,
+      "p_variance_one_sided": 0.1551844815518448,
+      "p_disparity_one_sided": 9.999000099990002e-05,
+      "null_variance_mean": -0.02940649869810442,
+      "null_variance_sd": 0.02757472567029029,
+      "null_variance_q95": 0.01586577961537247,
+      "null_disparity_mean": -0.0007029162284491987,
+      "null_disparity_q95": 0.011186755800503217,
+      "z_variance": 1.003419548987203
+    }
+  },
+  "P4ish_late_modification": {
+    "mean_procrustes_rate_early": 0.4515761474482732,
+    "mean_procrustes_rate_late": 0.4579001031564367,
+    "n_trajectories_for_rate": 160,
+    "aspect_change_mean": -0.1887816968617174,
+    "aspect_change_ci95": [
+      -0.3494540526629968,
+      -0.03784613061934234
+    ],
+    "aspect_sign_test_p": 1.0,
+    "aspect_n_increasing": 80,
+    "isoperimetric_change_mean": 0.026039547181720763,
+    "isoperimetric_change_ci95": [
+      0.005421749853391456,
+      0.0490852352691933
+    ],
+    "isoperimetric_sign_test_p": 0.3040598777154111,
+    "isoperimetric_n_increasing": 73,
+    "flatness_change_mean": 0.015133513775465412,
+    "flatness_change_ci95": [
+      0.005874027634500292,
+      0.02515163846732177
+    ],
+    "flatness_sign_test_p": 0.06868229204120632
+  },
+  "not_testable_here": [
+    "P2 second clause (trajectories to high-stability adults cross low-stability intermediates): needs a stability model in Westermann (U, Th, W) coordinates; these data are peristome outlines only.",
+    "P3 (trajectories vs top-T cells): needs the frozen W1 T map, which W1 cannot produce until G0-data passes.",
+    "H5 bounded-growth model: needs U/Th/W per stage; the AmmoniTools export does not carry whole-whorl sections."
+  ]
+}

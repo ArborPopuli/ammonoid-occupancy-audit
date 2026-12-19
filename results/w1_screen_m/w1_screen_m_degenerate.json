@@ -1,0 +1,57 @@
+{
+  "generated_by": "scripts/w1_screen_m_degenerate.py",
+  "finding": "screen M is degenerate on normalized Westermann coordinates: w = 1-U-Th exactly, so any U,Th-only proxy has |rho(w)|=1",
+  "retracts": "26a94f6's 'collapses to 0 %' -- it excluded sum-high for an artefactual reason; the rate does not collapse",
+  "correct_test": "every |T| cell inside the specimen hull, occ_T > 0, with occ_T/(|T|*p0) reported; sample-free",
+  "proxies": [
+    {
+      "proxy": "Th",
+      "abs_rho_U": 0.177,
+      "abs_rho_Th": 1.0,
+      "abs_rho_w": 0.585,
+      "screen_M": "FAIL"
+    },
+    {
+      "proxy": "U",
+      "abs_rho_U": 1.0,
+      "abs_rho_Th": 0.177,
+      "abs_rho_w": 0.695,
+      "screen_M": "FAIL"
+    },
+    {
+      "proxy": "U + Th",
+      "abs_rho_U": 0.695,
+      "abs_rho_Th": 0.585,
+      "abs_rho_w": 1.0,
+      "screen_M": "FAIL"
+    },
+    {
+      "proxy": "U - Th",
+      "abs_rho_U": 0.798,
+      "abs_rho_Th": 0.734,
+      "abs_rho_w": 0.122,
+      "screen_M": "PASS"
+    },
+    {
+      "proxy": "U * Th",
+      "abs_rho_U": 0.823,
+      "abs_rho_Th": 0.353,
+      "abs_rho_w": 0.936,
+      "screen_M": "FAIL"
+    }
+  ],
+  "fragility": [
+    {
+      "sample": "specimens (raw)",
+      "max_abs_rho": 0.662
+    },
+    {
+      "sample": "specimens (normalized)",
+      "max_abs_rho": 1.0
+    },
+    {
+      "sample": "3D grid cells (normalized)",
+      "max_abs_rho": 1.0
+    }
+  ]
+}

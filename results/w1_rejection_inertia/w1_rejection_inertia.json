@@ -1,0 +1,250 @@
+{
+  "generated_by": "scripts/w1_rejection_inertia.py",
+  "finding": "at alpha=0.025, occ_T - k_crit is never negative across 28 (edge, f) cells; the minimum is exactly 0, so only the 2 boundary cells are reachable and 26 cannot reject",
+  "alpha_dependence": {
+    "0.025": {
+      "reachable": 2,
+      "cells": 28,
+      "min_margin": 0
+    },
+    "0.05": {
+      "reachable": 5,
+      "cells": 28,
+      "min_margin": -2
+    },
+    "0.1": {
+      "reachable": 9,
+      "cells": 28,
+      "min_margin": -4
+    }
+  },
+  "weakens": "prism 048d1dd's '0 of 40' as an uncorrected claim",
+  "correct_form": "0 rejections in a design where only the reachable subset could have produced one",
+  "rule": "a 'zero of N' claim is informative only as 'zero of k' where k = cells with the criterion reachable",
+  "cells": [
+    {
+      "edge": 12,
+      "f": 0.05,
+      "absT": 2,
+      "occT": 2,
+      "k_crit": 1,
+      "margin": 1
+    },
+    {
+      "edge": 12,
+      "f": 0.1,
+      "absT": 4,
+      "occT": 4,
+      "k_crit": 3,
+      "margin": 1
+    },
+    {
+      "edge": 12,
+      "f": 0.25,
+      "absT": 10,
+      "occT": 9,
+      "k_crit": 8,
+      "margin": 1
+    },
+    {
+      "edge": 12,
+      "f": 0.5,
+      "absT": 18,
+      "occT": 17,
+      "k_crit": 16,
+      "margin": 1
+    },
+    {
+      "edge": 16,
+      "f": 0.05,
+      "absT": 4,
+      "occT": 3,
+      "k_crit": 2,
+      "margin": 1
+    },
+    {
+      "edge": 16,
+      "f": 0.1,
+      "absT": 6,
+      "occT": 4,
+      "k_crit": 3,
+      "margin": 1
+    },
+    {
+      "edge": 16,
+      "f": 0.25,
+      "absT": 16,
+      "occT": 14,
+      "k_crit": 12,
+      "margin": 2
+    },
+    {
+      "edge": 16,
+      "f": 0.5,
+      "absT": 30,
+      "occT": 26,
+      "k_crit": 25,
+      "margin": 1
+    },
+    {
+      "edge": 24,
+      "f": 0.05,
+      "absT": 8,
+      "occT": 6,
+      "k_crit": 2,
+      "margin": 4
+    },
+    {
+      "edge": 24,
+      "f": 0.1,
+      "absT": 14,
+      "occT": 10,
+      "k_crit": 6,
+      "margin": 4
+    },
+    {
+      "edge": 24,
+      "f": 0.25,
+      "absT": 36,
+      "occT": 23,
+      "k_crit": 21,
+      "margin": 2
+    },
+    {
+      "edge": 24,
+      "f": 0.5,
+      "absT": 66,
+      "occT": 41,
+      "k_crit": 41,
+      "margin": 0
+    },
+    {
+      "edge": 32,
+      "f": 0.05,
+      "absT": 12,
+      "occT": 5,
+      "k_crit": 2,
+      "margin": 3
+    },
+    {
+      "edge": 32,
+      "f": 0.1,
+      "absT": 24,
+      "occT": 8,
+      "k_crit": 7,
+      "margin": 1
+    },
+    {
+      "edge": 32,
+      "f": 0.25,
+      "absT": 60,
+      "occT": 28,
+      "k_crit": 24,
+      "margin": 4
+    },
+    {
+      "edge": 32,
+      "f": 0.5,
+      "absT": 112,
+      "occT": 50,
+      "k_crit": 50,
+      "margin": 0
+    },
+    {
+      "edge": 48,
+      "f": 0.05,
+      "absT": 26,
+      "occT": 7,
+      "k_crit": 3,
+      "margin": 4
+    },
+    {
+      "edge": 48,
+      "f": 0.1,
+      "absT": 54,
+      "occT": 10,
+      "k_crit": 9,
+      "margin": 1
+    },
+    {
+      "edge": 48,
+      "f": 0.25,
+      "absT": 134,
+      "occT": 39,
+      "k_crit": 29,
+      "margin": 10
+    },
+    {
+      "edge": 48,
+      "f": 0.5,
+      "absT": 252,
+      "occT": 67,
+      "k_crit": 61,
+      "margin": 6
+    },
+    {
+      "edge": 64,
+      "f": 0.05,
+      "absT": 48,
+      "occT": 7,
+      "k_crit": 3,
+      "margin": 4
+    },
+    {
+      "edge": 64,
+      "f": 0.1,
+      "absT": 96,
+      "occT": 13,
+      "k_crit": 9,
+      "margin": 4
+    },
+    {
+      "edge": 64,
+      "f": 0.25,
+      "absT": 238,
+      "occT": 44,
+      "k_crit": 31,
+      "margin": 13
+    },
+    {
+      "edge": 64,
+      "f": 0.5,
+      "absT": 443,
+      "occT": 76,
+      "k_crit": 64,
+      "margin": 12
+    },
+    {
+      "edge": 96,
+      "f": 0.05,
+      "absT": 106,
+      "occT": 6,
+      "k_crit": 3,
+      "margin": 3
+    },
+    {
+      "edge": 96,
+      "f": 0.1,
+      "absT": 214,
+      "occT": 14,
+      "k_crit": 10,
+      "margin": 4
+    },
+    {
+      "edge": 96,
+      "f": 0.25,
+      "absT": 534,
+      "occT": 48,
+      "k_crit": 33,
+      "margin": 15
+    },
+    {
+      "edge": 96,
+      "f": 0.5,
+      "absT": 1000,
+      "occT": 80,
+      "k_crit": 68,
+      "margin": 12
+    }
+  ]
+}

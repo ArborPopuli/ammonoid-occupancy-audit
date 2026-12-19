@@ -1,0 +1,62 @@
+{
+  "generated_by": "scripts/w1_gridfree_sensitivity.py",
+  "applies_own_rule_to": "4f9c0da's rho(Th, kNN density) replacement",
+  "k": 5,
+  "draws": 400,
+  "blocks": [
+    {
+      "block": "Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007",
+      "n": 96,
+      "norm_euc": {
+        "rho": -0.341,
+        "z": -3.3
+      },
+      "norm_rank": {
+        "rho": -0.315,
+        "z": -3.1
+      },
+      "raw_euc": {
+        "rho": -0.329,
+        "z": -3.0
+      }
+    },
+    {
+      "block": "Earliest Jurassic (Hettangian): Geux 1995",
+      "n": 42,
+      "norm_euc": {
+        "rho": -0.192,
+        "z": -1.3
+      },
+      "norm_rank": {
+        "rho": 0.03,
+        "z": 0.2
+      },
+      "raw_euc": {
+        "rho": 0.133,
+        "z": 0.8
+      }
+    },
+    {
+      "block": "Intraspecies Variation (Hettangian): Guex 1995",
+      "n": 33,
+      "norm_euc": {
+        "rho": -0.218,
+        "z": -1.2
+      },
+      "norm_rank": {
+        "rho": 0.021,
+        "z": 0.1
+      },
+      "raw_euc": {
+        "rho": -0.407,
+        "z": -2.3
+      }
+    }
+  ],
+  "anisian_robust": true,
+  "sign_unstable_blocks": [
+    "Earliest Jurassic (Hettangian): Geux 199",
+    "Intraspecies Variation (Hettangian): Gue"
+  ],
+  "claim": "on Anisian ONLY, high-Th morphospace is sparsely sampled (rho -0.31..-0.34, z -3.0..-3.3 across three metric/space combinations); the other two blocks are sign-unstable and carry no claim"
+}

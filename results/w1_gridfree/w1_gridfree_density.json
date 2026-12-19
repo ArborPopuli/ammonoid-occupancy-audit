@@ -1,0 +1,81 @@
+{
+  "generated_by": "scripts/w1_gridfree_density.py",
+  "retracts": "rho(Th,count) = -0.44 -- grid-dependent by construction, decays from -0.72 at edge 10 to -0.04 at edge 96",
+  "replacement": "rho(Th, -kNN distance), grid-free",
+  "grid_dependence": [
+    {
+      "edge": 10,
+      "N": 12,
+      "rho": -0.72
+    },
+    {
+      "edge": 12,
+      "N": 19,
+      "rho": -0.658
+    },
+    {
+      "edge": 16,
+      "N": 33,
+      "rho": -0.599
+    },
+    {
+      "edge": 24,
+      "N": 70,
+      "rho": -0.366
+    },
+    {
+      "edge": 32,
+      "N": 121,
+      "rho": -0.331
+    },
+    {
+      "edge": 48,
+      "N": 267,
+      "rho": -0.287
+    },
+    {
+      "edge": 64,
+      "N": 476,
+      "rho": -0.148
+    },
+    {
+      "edge": 96,
+      "N": 1069,
+      "rho": -0.041
+    }
+  ],
+  "blocks": [
+    {
+      "block": "Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007",
+      "n": 96,
+      "rho_k3": -0.326,
+      "z_k3": -3.1,
+      "rho_k5": -0.341,
+      "z_k5": -3.4,
+      "rho_k10": -0.316,
+      "z_k10": -3.0
+    },
+    {
+      "block": "Earliest Jurassic (Hettangian): Geux 1995",
+      "n": 42,
+      "rho_k3": -0.228,
+      "z_k3": -1.4,
+      "rho_k5": -0.192,
+      "z_k5": -1.2,
+      "rho_k10": -0.132,
+      "z_k10": -0.8
+    },
+    {
+      "block": "Intraspecies Variation (Hettangian): Guex 1995",
+      "n": 33,
+      "rho_k3": -0.109,
+      "z_k3": -0.6,
+      "rho_k5": -0.218,
+      "z_k5": -1.3,
+      "rho_k10": -0.248,
+      "z_k10": -1.5
+    }
+  ],
+  "sign_negative_all": true,
+  "claim": "on Anisian high-Th morphospace is sparsely sampled (z = -3.4); other blocks consistent in sign but underpowered"
+}

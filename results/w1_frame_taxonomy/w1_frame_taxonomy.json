@@ -1,0 +1,67 @@
+{
+  "generated_by": "scripts/w1_frame_taxonomy.py",
+  "corrects": "cobalt d65fdd4's binary -- specimen-level is NOT sufficient for frame-invariance",
+  "knn_by_frame": [
+    {
+      "combo": "normalized euclid",
+      "rho": -0.341,
+      "z": -3.3
+    },
+    {
+      "combo": "normalized rank",
+      "rho": -0.315,
+      "z": -2.9
+    },
+    {
+      "combo": "raw euclid",
+      "rho": -0.329,
+      "z": -3.3
+    },
+    {
+      "combo": "raw rank",
+      "rho": -0.057,
+      "z": -0.6
+    }
+  ],
+  "order_stats": {
+    "U": {
+      "raw_median": 0.263,
+      "norm_median": 0.123,
+      "rank_corr": 0.9733,
+      "specimens_reordered": 83
+    },
+    "Th": {
+      "raw_median": 0.326,
+      "norm_median": 0.159,
+      "rank_corr": 0.9255,
+      "specimens_reordered": 87
+    },
+    "w": {
+      "raw_median": 1.466,
+      "norm_median": 0.706,
+      "rank_corr": 0.7021,
+      "specimens_reordered": 92
+    }
+  },
+  "taxonomy": [
+    {
+      "class": "C0 label / count only",
+      "examples": "n specimens, genus list, stage label",
+      "quotable": "YES",
+      "frames": "none"
+    },
+    {
+      "class": "C1 coordinate statistic",
+      "examples": "median U, IQR Th, rank order, kNN density",
+      "quotable": "NO",
+      "frames": "space (+ metric for distance)"
+    },
+    {
+      "class": "C3 grid statistics",
+      "examples": "O_top, |T|, rates, rho(count)",
+      "quotable": "NO",
+      "frames": "all five frames"
+    }
+  ],
+  "seventh_frame": "the metric -- distance needs one, and my own kNN replacement introduced it"
+}

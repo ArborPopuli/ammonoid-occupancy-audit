@@ -1,0 +1,71 @@
+{
+  "generated_by": "scripts/w1_unit_frame.py",
+  "frame": "unit of analysis (whorl / specimen / adult morphotype)",
+  "finding": "every whorl-unit cell saturates at n/N 1.20-2.73 and yields no verdict; only the adult unit is estimable, which is what 8dbc1c9 used",
+  "eighth_subframe": "unit of analysis",
+  "ninth_subframe": "grouping rule -- 12 of 150 shells carry more than one Stage label, so stage assignment is undetermined for 8 %",
+  "n_shells": 150,
+  "failure_mode": "saturation, not bias -- the safer failure, and why this frame did not produce a retracted number",
+  "rows": [
+    {
+      "slice": "Givetian",
+      "unit": "adult",
+      "n": 75,
+      "N": 214,
+      "absT": 42,
+      "p": 0.042275,
+      "n_over_N": 0.35,
+      "state": "NO_GAP"
+    },
+    {
+      "slice": "Givetian",
+      "unit": "whorls",
+      "n": 595,
+      "N": 291,
+      "absT": 58,
+      "p": 0.0,
+      "n_over_N": 2.04,
+      "state": "SATURATED (uninformative)"
+    },
+    {
+      "slice": "Eifelian",
+      "unit": "adult",
+      "n": 40,
+      "N": 185,
+      "absT": 36,
+      "p": 0.060327,
+      "n_over_N": 0.22,
+      "state": "NO_GAP"
+    },
+    {
+      "slice": "Eifelian",
+      "unit": "whorls",
+      "n": 653,
+      "N": 239,
+      "absT": 48,
+      "p": 0.0,
+      "n_over_N": 2.73,
+      "state": "SATURATED (uninformative)"
+    },
+    {
+      "slice": "Emsian",
+      "unit": "adult",
+      "n": 32,
+      "N": 170,
+      "absT": 34,
+      "p": 0.991305,
+      "n_over_N": 0.19,
+      "state": "NO_GAP"
+    },
+    {
+      "slice": "Emsian",
+      "unit": "whorls",
+      "n": 237,
+      "N": 197,
+      "absT": 40,
+      "p": 0.031297,
+      "n_over_N": 1.2,
+      "state": "SATURATED (uninformative)"
+    }
+  ]
+}

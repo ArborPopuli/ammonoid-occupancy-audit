@@ -1,0 +1,35 @@
+{
+  "n_specimens": 143,
+  "table": {
+    "1": {
+      "sep_refit": 0.3990083503444985,
+      "global_fit": 1.0236701828292476,
+      "cov_trace": 0.9231823020221657
+    },
+    "2": {
+      "sep_refit": 0.9669853218537164,
+      "global_fit": 1.047058522570618,
+      "cov_trace": 0.94658930178417
+    },
+    "3": {
+      "sep_refit": 1.4483065943222295,
+      "global_fit": 1.032256125178675,
+      "cov_trace": 0.9513431872306823
+    }
+  },
+  "swing_sep_refit": 3.629765124142843,
+  "swing_global_fit": 1.0228475344243484,
+  "cov_trace": {
+    "ratio": 0.9513431872306823,
+    "p_expansion": 0.9946684438520493,
+    "p_contraction": 0.005664778407197601
+  },
+  "global_gpa": {
+    "ratio": 1.032256125178675,
+    "p_expansion": 0.13953488372093023,
+    "p_contraction": 0.8637873754152824,
+    "n_perm": 300
+  },
+  "conclusion": "expansion not significant under either statistic; contraction significant only under the covariance-trace statistic",
+  "seed": 20261217
+}

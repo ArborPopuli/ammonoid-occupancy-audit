@@ -1,0 +1,86 @@
+{
+  "generated_by": "scripts/w1_structural_blind.py",
+  "confirms": "cobalt 2ebc6c2: edge thinning contracts the hull (N 267->112)",
+  "extends": "his unrun caveat FAILS: interior thinning gives p 0.65-0.68 at every edge with layers > 1",
+  "mechanism": "density rises as N falls under interior thinning, so occT moves toward or past its null expectation; the statistic is not monotone in gap strength",
+  "caveat": "one slice, one proxy, one family of thinning operators; a fixed-count T or a density-matched null could restore monotonicity -- untested, and that is the next experiment",
+  "clouds": {
+    "full": {
+      "n": 96,
+      "N": 267,
+      "hull_vertices": 9,
+      "th_min": 0.185,
+      "th_max": 0.766,
+      "occupied_cells": 69,
+      "density": 0.258,
+      "absT": 54,
+      "layers": 1.12,
+      "occupied_T": 10,
+      "expected": 19.4,
+      "p": 0.0376,
+      "T_th_median": 0.208
+    },
+    "thin top 30% Th": {
+      "n": 67,
+      "N": 112,
+      "hull_vertices": 8,
+      "th_min": 0.185,
+      "th_max": 0.373,
+      "occupied_cells": 45,
+      "density": 0.402,
+      "absT": 22,
+      "layers": 0.46,
+      "occupied_T": 8,
+      "expected": 13.2,
+      "p": 0.2711,
+      "T_th_median": 0.135
+    },
+    "thin MIDDLE 40%": {
+      "n": 49,
+      "N": 218,
+      "hull_vertices": 8,
+      "th_min": 0.185,
+      "th_max": 0.766,
+      "occupied_cells": 41,
+      "density": 0.188,
+      "absT": 44,
+      "layers": 0.92,
+      "occupied_T": 10,
+      "expected": 9.9,
+      "p": 0.7368,
+      "T_th_median": 0.212
+    }
+  },
+  "interior_sweep": [
+    {
+      "edge": 16,
+      "layers": 0.38,
+      "p": 0.215
+    },
+    {
+      "edge": 24,
+      "layers": 0.5,
+      "p": 0.986
+    },
+    {
+      "edge": 32,
+      "layers": 0.62,
+      "p": 0.4225
+    },
+    {
+      "edge": 48,
+      "layers": 0.92,
+      "p": 0.7368
+    },
+    {
+      "edge": 64,
+      "layers": 1.22,
+      "p": 0.683
+    },
+    {
+      "edge": 96,
+      "layers": 1.81,
+      "p": 0.6468
+    }
+  ]
+}

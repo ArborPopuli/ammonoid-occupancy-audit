@@ -1,0 +1,58 @@
+{
+  "generated_by": "scripts/w1_sparsify_vs_truncate.py",
+  "retracts": "f8b56e5 'estimator is not monotone in gap strength' -- the test truncated the low extreme, which contracts the hull",
+  "confirms": "prism 1134: truncation hides a gap; sparsification measures it",
+  "occT_monotone_under_sparsification": true,
+  "reject_rate_still_non_monotone": true,
+  "table": [
+    {
+      "r": 1.0,
+      "mean_n": 96.0,
+      "mean_N": 476.0,
+      "mean_occT": 13.0,
+      "sd_occT": 0.0,
+      "reject_pct": 0.0
+    },
+    {
+      "r": 0.75,
+      "mean_n": 86.7,
+      "mean_N": 463.0,
+      "mean_occT": 11.15,
+      "sd_occT": 0.91,
+      "reject_pct": 0.0
+    },
+    {
+      "r": 0.5,
+      "mean_n": 78.2,
+      "mean_N": 455.6,
+      "mean_occT": 9.25,
+      "sd_occT": 1.26,
+      "reject_pct": 5.0
+    },
+    {
+      "r": 0.35,
+      "mean_n": 73.6,
+      "mean_N": 448.4,
+      "mean_occT": 8.2,
+      "sd_occT": 1.4,
+      "reject_pct": 20.0
+    },
+    {
+      "r": 0.2,
+      "mean_n": 69.0,
+      "mean_N": 438.6,
+      "mean_occT": 7.65,
+      "sd_occT": 1.24,
+      "reject_pct": 15.0
+    },
+    {
+      "r": 0.05,
+      "mean_n": 64.8,
+      "mean_N": 419.4,
+      "mean_occT": 6.55,
+      "sd_occT": 0.97,
+      "reject_pct": 10.0
+    }
+  ],
+  "caveat": "one slice, one edge, frozen proxy pair, random not spatially structured thinning"
+}

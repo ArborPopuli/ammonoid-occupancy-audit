@@ -1,0 +1,36 @@
+config,slice,o_top,gap,verdict
+default,Givetian,0.5,0.5,INSUFFICIENT
+default,Eifelian,,,INSUFFICIENT
+default,Emsian,1.0,0.0,INSUFFICIENT
+default,Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007,,,INSUFFICIENT
+default,Earliest Jurassic (Hettangian): Geux 1995,,,INSUFFICIENT
+drag_Th_x2,Givetian,0.5,0.5,INSUFFICIENT
+drag_Th_x2,Eifelian,,,INSUFFICIENT
+drag_Th_x2,Emsian,1.0,0.0,INSUFFICIENT
+drag_Th_x2,Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007,,,INSUFFICIENT
+drag_Th_x2,Earliest Jurassic (Hettangian): Geux 1995,,,INSUFFICIENT
+drag_Th_x0.5,Givetian,0.6667,0.3333,INSUFFICIENT
+drag_Th_x0.5,Eifelian,1.0,0.0,INSUFFICIENT
+drag_Th_x0.5,Emsian,1.0,0.0,INSUFFICIENT
+drag_Th_x0.5,Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007,1.0,-0.005,INSUFFICIENT
+drag_Th_x0.5,Earliest Jurassic (Hettangian): Geux 1995,1.0,0.0,INSUFFICIENT
+drag_w_x2,Givetian,0.6667,0.3333,INSUFFICIENT
+drag_w_x2,Eifelian,1.0,0.0,INSUFFICIENT
+drag_w_x2,Emsian,1.0,0.0,INSUFFICIENT
+drag_w_x2,Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007,1.0,-0.005,INSUFFICIENT
+drag_w_x2,Earliest Jurassic (Hettangian): Geux 1995,1.0,0.0,INSUFFICIENT
+stab_Th_x2,Givetian,0.5,0.5,INSUFFICIENT
+stab_Th_x2,Eifelian,,,INSUFFICIENT
+stab_Th_x2,Emsian,1.0,0.0,INSUFFICIENT
+stab_Th_x2,Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007,,,INSUFFICIENT
+stab_Th_x2,Earliest Jurassic (Hettangian): Geux 1995,,,INSUFFICIENT
+stab_w_x2,Givetian,0.5,0.5,INSUFFICIENT
+stab_w_x2,Eifelian,,,INSUFFICIENT
+stab_w_x2,Emsian,1.0,0.0,INSUFFICIENT
+stab_w_x2,Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007,,,INSUFFICIENT
+stab_w_x2,Earliest Jurassic (Hettangian): Geux 1995,,,INSUFFICIENT
+swap_weights,Givetian,0.6667,0.3333,INSUFFICIENT
+swap_weights,Eifelian,1.0,0.0,INSUFFICIENT
+swap_weights,Emsian,1.0,0.0,INSUFFICIENT
+swap_weights,Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007,1.0,-0.005,INSUFFICIENT
+swap_weights,Earliest Jurassic (Hettangian): Geux 1995,1.0,0.0,INSUFFICIENT

@@ -1,0 +1,29 @@
+{
+  "generated_by": "scripts/w1_knn_k_frame.py",
+  "accepts": "cobalt 89e2a8a: k is a free axis; spread 0.278 vs my reported +/-0.02, understated ~14x",
+  "explains": "his RAW arm is 2-D (U,Th), reproduced to 3 dp at every k: -.424/-.364/-.360/-.357/-.340/-.160",
+  "open_discrepancy": "his NORMALISED arm's sign flip is NOT reproduced by 2-D alone or by normalise_UTH; it needs his exact rescaling, unpublished -- recorded, not claimed",
+  "withdraws": "rho = -0.33 +/- 0.02 (true spread over space x metric x k = 0.43)",
+  "seventh_subframe": "dimension (2-D vs 3-D)",
+  "closing": "the apparatus has more free parameters than this data can pin down; J1/J2 is only the first",
+  "k_3d_raw": {
+    "1": -0.458,
+    "5": -0.329,
+    "8": -0.315,
+    "12": -0.298,
+    "20": -0.281,
+    "40": -0.252,
+    "70": -0.216,
+    "94": -0.18
+  },
+  "k_3d_norm": {
+    "1": -0.321,
+    "5": -0.341,
+    "8": -0.335,
+    "12": -0.305,
+    "20": -0.285,
+    "40": -0.265,
+    "70": -0.23,
+    "94": -0.147
+  }
+}

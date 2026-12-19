@@ -1,0 +1,247 @@
+{
+  "generated_by": "scripts/w1_real_occupancy.py",
+  "resolution": 12,
+  "draws": 300,
+  "seed": 20261217,
+  "min_specimens": 30,
+  "min_genera": 5,
+  "proxy_is_published_J1_J2": false,
+  "proxy_caveat": "ProxyParams is the placeholder from the synthetic lane; Hebdon 2022 J1/J2 could not be extracted in closed form from local texts. All numbers are PROVISIONAL ON THE PROXY.",
+  "n_slices_loaded": 7,
+  "n_slices_estimable": 5,
+  "slices": [
+    {
+      "slice": "Givetian",
+      "source": "allaire2023_SOM_4",
+      "coordinate_kind": "derived",
+      "n_specimens": 600,
+      "n_genera": 31,
+      "estimable_slice": true,
+      "resolution": 12,
+      "n_feasible": 20,
+      "n_T_feasible": 2,
+      "o_top_observed": 0.5,
+      "o_top_null_expected": 1.0,
+      "null_q025": 1.0,
+      "null_q95": 1.0,
+      "gap": 0.5,
+      "gap_excludes_zero": true,
+      "estimable": false,
+      "estimability": {
+        "n_occ": 600,
+        "n_feasible": 20,
+        "n_T": 2,
+        "n_over_N": 30.0,
+        "saturated": true,
+        "estimable": false,
+        "reasons": [
+          "n_occ > n_feasible (structural saturation)",
+          "|T| < 10 cells"
+        ]
+      },
+      "verdict": "INSUFFICIENT"
+    },
+    {
+      "slice": "Eifelian",
+      "source": "allaire2023_SOM_4",
+      "coordinate_kind": "derived",
+      "n_specimens": 665,
+      "n_genera": 21,
+      "estimable_slice": true,
+      "resolution": 12,
+      "n_feasible": 18,
+      "n_T_feasible": 0,
+      "o_top_observed": null,
+      "o_top_null_expected": null,
+      "null_q025": null,
+      "null_q95": null,
+      "gap": null,
+      "gap_excludes_zero": false,
+      "estimable": false,
+      "estimability": {
+        "n_occ": 665,
+        "n_feasible": 18,
+        "n_T": 0,
+        "n_over_N": 36.94444444444444,
+        "saturated": true,
+        "estimable": false,
+        "reasons": [
+          "n_occ > n_feasible (structural saturation)",
+          "|T| < 10 cells"
+        ]
+      },
+      "verdict": "INSUFFICIENT"
+    },
+    {
+      "slice": "Emsian",
+      "source": "allaire2023_SOM_4",
+      "coordinate_kind": "derived",
+      "n_specimens": 240,
+      "n_genera": 14,
+      "estimable_slice": true,
+      "resolution": 12,
+      "n_feasible": 13,
+      "n_T_feasible": 3,
+      "o_top_observed": 1.0,
+      "o_top_null_expected": 1.0,
+      "null_q025": 1.0,
+      "null_q95": 1.0,
+      "gap": 0.0,
+      "gap_excludes_zero": false,
+      "estimable": false,
+      "estimability": {
+        "n_occ": 240,
+        "n_feasible": 13,
+        "n_T": 3,
+        "n_over_N": 18.46153846153846,
+        "saturated": true,
+        "estimable": false,
+        "reasons": [
+          "n_occ > n_feasible (structural saturation)",
+          "|T| < 10 cells"
+        ]
+      },
+      "verdict": "INSUFFICIENT"
+    },
+    {
+      "slice": "Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007",
+      "source": "westermann_appendixD",
+      "coordinate_kind": "shipped",
+      "n_specimens": 96,
+      "n_genera": 56,
+      "estimable_slice": true,
+      "resolution": 12,
+      "n_feasible": 19,
+      "n_T_feasible": 0,
+      "o_top_observed": null,
+      "o_top_null_expected": null,
+      "null_q025": null,
+      "null_q95": null,
+      "gap": null,
+      "gap_excludes_zero": false,
+      "estimable": false,
+      "estimability": {
+        "n_occ": 96,
+        "n_feasible": 19,
+        "n_T": 0,
+        "n_over_N": 5.052631578947368,
+        "saturated": true,
+        "estimable": false,
+        "reasons": [
+          "n_occ > n_feasible (structural saturation)",
+          "|T| < 10 cells"
+        ]
+      },
+      "verdict": "INSUFFICIENT"
+    },
+    {
+      "slice": "Earliest Jurassic (Hettangian): Geux 1995",
+      "source": "westermann_appendixD",
+      "coordinate_kind": "shipped",
+      "n_specimens": 42,
+      "n_genera": 21,
+      "estimable_slice": true,
+      "resolution": 12,
+      "n_feasible": 5,
+      "n_T_feasible": 0,
+      "o_top_observed": null,
+      "o_top_null_expected": null,
+      "null_q025": null,
+      "null_q95": null,
+      "gap": null,
+      "gap_excludes_zero": false,
+      "estimable": false,
+      "estimability": {
+        "n_occ": 42,
+        "n_feasible": 5,
+        "n_T": 0,
+        "n_over_N": 8.4,
+        "saturated": true,
+        "estimable": false,
+        "reasons": [
+          "n_occ > n_feasible (structural saturation)",
+          "|T| < 10 cells"
+        ]
+      },
+      "verdict": "INSUFFICIENT"
+    },
+    {
+      "slice": "Intraspecies Variation (Hettangian): Guex 1995",
+      "source": "westermann_appendixD",
+      "coordinate_kind": "shipped",
+      "n_specimens": 33,
+      "n_genera": 2,
+      "estimable_slice": false,
+      "skipped": "fails frozen >=30 specimens & >=5 genera rule"
+    },
+    {
+      "slice": "Macellari 1986",
+      "source": "westermann_appendixD",
+      "coordinate_kind": "shipped",
+      "n_specimens": 6,
+      "n_genera": 1,
+      "estimable_slice": false,
+      "skipped": "fails frozen >=30 specimens & >=5 genera rule"
+    }
+  ],
+  "proxy_sensitivity": {
+    "configs": [
+      "default",
+      "drag_Th_x2",
+      "drag_Th_x0.5",
+      "drag_w_x2",
+      "stab_Th_x2",
+      "stab_w_x2",
+      "swap_weights"
+    ],
+    "stable_slices": 5,
+    "total_slices": 5,
+    "per_slice": {
+      "Eifelian": {
+        "n_configs": 7,
+        "counts": {
+          "INSUFFICIENT": 7
+        },
+        "majority": "INSUFFICIENT",
+        "stable": true,
+        "majority_fraction": 1.0
+      },
+      "Earliest Jurassic (Hettangian): Geux 1995": {
+        "n_configs": 7,
+        "counts": {
+          "INSUFFICIENT": 7
+        },
+        "majority": "INSUFFICIENT",
+        "stable": true,
+        "majority_fraction": 1.0
+      },
+      "Emsian": {
+        "n_configs": 7,
+        "counts": {
+          "INSUFFICIENT": 7
+        },
+        "majority": "INSUFFICIENT",
+        "stable": true,
+        "majority_fraction": 1.0
+      },
+      "Givetian": {
+        "n_configs": 7,
+        "counts": {
+          "INSUFFICIENT": 7
+        },
+        "majority": "INSUFFICIENT",
+        "stable": true,
+        "majority_fraction": 1.0
+      },
+      "Middle Triassic (Anisian): Monnet and Bucher 2005; Jenks et al. 2007": {
+        "n_configs": 7,
+        "counts": {
+          "INSUFFICIENT": 7
+        },
+        "majority": "INSUFFICIENT",
+        "stable": true,
+        "majority_fraction": 1.0
+      }
+    }
+  }
+}

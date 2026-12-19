@@ -1,0 +1,49 @@
+{
+  "generated_by": "scripts/w1_boxface_check.py",
+  "gate": "|rho(proxy, coord)| < 0.9 on U, Th, w",
+  "my_proxies": {
+    "sum-high": {
+      "admissible": false
+    },
+    "Th-high": {
+      "admissible": false
+    },
+    "Th-low": {
+      "admissible": false
+    },
+    "U-high": {
+      "admissible": false
+    },
+    "U-low": {
+      "admissible": false
+    },
+    "corner(U-Th)": {
+      "admissible": true
+    },
+    "-O1+O2 (frozen)": {
+      "admissible": true
+    }
+  },
+  "recomputed": {
+    "corner(U-Th)": {
+      "cells": 8,
+      "reject": 0,
+      "rate": 0.0,
+      "rejecting_cells": [],
+      "occT_over_expected": []
+    },
+    "-O1+O2 (frozen)": {
+      "cells": 8,
+      "reject": 1,
+      "rate": 12.5,
+      "rejecting_cells": [
+        "edge 24 f=0.5 |T|/N=0.94 occ_T=41 ratio=0.453 SATURATED"
+      ],
+      "occT_over_expected": [
+        0.453
+      ]
+    }
+  },
+  "retracts": "401a62e's 27.1 % as a design property: 5 of 6 proxies were box faces, and the remaining composite rejection is saturated",
+  "survives": "box-face mechanism explains every rejection in both grids; prism's |rho| gate would have caught all of them"
+}

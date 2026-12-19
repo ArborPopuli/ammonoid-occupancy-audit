@@ -1,0 +1,283 @@
+{
+  "generated_utc": "2026-12-17T10:51:30.381078+00:00",
+  "python": "3.12.13",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "n_specimens": 162,
+  "n_peristomes": 1367,
+  "n_genera": 14,
+  "descriptor_dim": 64,
+  "m_resample": 32,
+  "nbins": 4,
+  "nperm": 1000,
+  "nboot": 1000,
+  "seed": 20261217,
+  "ordering_mean_r": 0.9468575777327563,
+  "ordering_n": 161,
+  "ordering_frac_positive": 0.9937888198757764,
+  "p2": {
+    "bins": {
+      "0": {
+        "n": 356,
+        "logdet": -693.7930362987343,
+        "trace": 2.7638255574365633
+      },
+      "1": {
+        "n": 280,
+        "logdet": -694.5977574454379,
+        "trace": 2.70411856475115
+      },
+      "2": {
+        "n": 322,
+        "logdet": -687.875131079528,
+        "trace": 2.6781528393882486
+      },
+      "3": {
+        "n": 409,
+        "logdet": -687.784572478606,
+        "trace": 2.5854090168695123
+      }
+    },
+    "obs_trace_ratio": 0.9354458026169598,
+    "obs_logdet_gain": 6.008463820128213,
+    "null_trace_ratio_mean": 1.0025675472378646,
+    "null_trace_ratio_q95": 1.0277454781238624,
+    "null_logdet_gain_mean": 4.246292849013414,
+    "null_logdet_gain_q95": 11.117880590360635,
+    "p_trace": 1.0,
+    "p_logdet": 0.33966033966033965,
+    "n_perm": 1000
+  },
+  "p2_bootstrap": {
+    "n_boot": 1000,
+    "mean": 0.9359584159220394,
+    "q025": 0.8995697107265125,
+    "q975": 0.9753756382858713,
+    "frac_gt1": 0.0
+  },
+  "p2_balanced_panel": {
+    "5": {
+      "bins": {
+        "0": {
+          "n": 157,
+          "logdet": -716.615012013861,
+          "trace": 2.761558634787696
+        },
+        "1": {
+          "n": 157,
+          "logdet": -710.547024720625,
+          "trace": 2.765095609998989
+        },
+        "2": {
+          "n": 157,
+          "logdet": -712.8986256890033,
+          "trace": 2.692505669939271
+        },
+        "3": {
+          "n": 314,
+          "logdet": -690.4530581490524,
+          "trace": 2.73074715028916
+        }
+      },
+      "obs_trace_ratio": 0.9888427194301073,
+      "obs_logdet_gain": 26.161953864808652,
+      "null_trace_ratio_mean": 0.9991909886715422,
+      "null_trace_ratio_q95": 1.0329796927583927,
+      "null_logdet_gain_mean": 16.78511694381534,
+      "null_logdet_gain_q95": 24.47269728110316,
+      "p_trace": 0.6706586826347305,
+      "p_logdet": 0.02594810379241517,
+      "n_perm": 500,
+      "K": 5,
+      "n_specimens": 157,
+      "n_rows": 785,
+      "rms_pairwise_dist_by_bin": [
+        2.3501313302825,
+        2.3516358604167396,
+        2.3205627205224473,
+        2.336984018040842
+      ]
+    },
+    "6": {
+      "bins": {
+        "0": {
+          "n": 286,
+          "logdet": -697.3361149486184,
+          "trace": 2.788247728501752
+        },
+        "1": {
+          "n": 143,
+          "logdet": -716.3497892118669,
+          "trace": 2.7415565896184493
+        },
+        "2": {
+          "n": 143,
+          "logdet": -710.7613086332298,
+          "trace": 2.807950098510063
+        },
+        "3": {
+          "n": 286,
+          "logdet": -691.2084191326809,
+          "trace": 2.666256486708409
+        }
+      },
+      "obs_trace_ratio": 0.9562480619830382,
+      "obs_logdet_gain": 6.1276958159375,
+      "null_trace_ratio_mean": 1.000105312750516,
+      "null_trace_ratio_q95": 1.0260707570830272,
+      "null_logdet_gain_mean": -0.3091299073793737,
+      "null_logdet_gain_q95": 7.61962563690884,
+      "p_trace": 1.0,
+      "p_logdet": 0.10179640718562874,
+      "n_perm": 500,
+      "K": 6,
+      "n_specimens": 143,
+      "n_rows": 858,
+      "rms_pairwise_dist_by_bin": [
+        2.3614604500189085,
+        2.3416048298628227,
+        2.36978906171417,
+        2.3092234567959893
+      ]
+    },
+    "8": {
+      "bins": {
+        "0": {
+          "n": 212,
+          "logdet": -694.9530814492372,
+          "trace": 2.8299779864365524
+        },
+        "1": {
+          "n": 212,
+          "logdet": -694.5584596964234,
+          "trace": 2.8169456096618486
+        },
+        "2": {
+          "n": 212,
+          "logdet": -691.8070874218215,
+          "trace": 2.690720731942518
+        },
+        "3": {
+          "n": 212,
+          "logdet": -696.2720054635945,
+          "trace": 2.7207834937986637
+        }
+      },
+      "obs_trace_ratio": 0.961415073487768,
+      "obs_logdet_gain": -1.3189240143573215,
+      "null_trace_ratio_mean": 0.9995966520139057,
+      "null_trace_ratio_q95": 1.0315501789465675,
+      "null_logdet_gain_mean": 0.037564242438971406,
+      "null_logdet_gain_q95": 8.77456157108618,
+      "p_trace": 0.9700598802395209,
+      "p_logdet": 0.5948103792415169,
+      "n_perm": 500,
+      "K": 8,
+      "n_specimens": 106,
+      "n_rows": 848,
+      "rms_pairwise_dist_by_bin": [
+        2.3790661976651895,
+        2.3735819386159176,
+        2.319793409742565,
+        2.3327166539460653
+      ]
+    },
+    "10": {
+      "bins": {
+        "0": {
+          "n": 147,
+          "logdet": -724.8461041147233,
+          "trace": 2.6716788055643033
+        },
+        "1": {
+          "n": 98,
+          "logdet": -739.110261125266,
+          "trace": 2.584330526196169
+        },
+        "2": {
+          "n": 98,
+          "logdet": -738.3930016454406,
+          "trace": 2.5521378707303417
+        },
+        "3": {
+          "n": 147,
+          "logdet": -718.0229540672506,
+          "trace": 2.436603040343889
+        }
+      },
+      "obs_trace_ratio": 0.9120119661349927,
+      "obs_logdet_gain": 6.823150047472723,
+      "null_trace_ratio_mean": 0.9996115226613392,
+      "null_trace_ratio_q95": 1.0440819586002994,
+      "null_logdet_gain_mean": -0.6753446305004318,
+      "null_logdet_gain_q95": 9.986210733229449,
+      "p_trace": 0.9960079840319361,
+      "p_logdet": 0.11377245508982035,
+      "n_perm": 500,
+      "K": 10,
+      "n_specimens": 49,
+      "n_rows": 490,
+      "rms_pairwise_dist_by_bin": [
+        2.3115703777148138,
+        2.2734689468722324,
+        2.259264424865023,
+        2.2075339364747664
+      ]
+    }
+  },
+  "p2_primary_K": 8,
+  "p2_paired_sensitivity": {
+    "n_specimens": 39,
+    "n_peristomes": 297,
+    "n_specimens_with_equal_side_counts": 39,
+    "obs_trace_ratio": 0.890073888677563,
+    "null_q95": 1.2521302107276624,
+    "p": 0.7892107892107892
+  },
+  "p2_bin_sensitivity": {
+    "3": {
+      "obs_trace_ratio": 0.9480612986346607,
+      "null_q95": 1.0216216800935363,
+      "p": 1.0,
+      "n_first": 454,
+      "n_last": 508
+    },
+    "4": {
+      "obs_trace_ratio": 0.9354458026169598,
+      "null_q95": 1.0263467164612101,
+      "p": 1.0,
+      "n_first": 356,
+      "n_last": 409
+    },
+    "5": {
+      "obs_trace_ratio": 0.9355445365415186,
+      "null_q95": 1.0242294866127764,
+      "p": 1.0,
+      "n_first": 312,
+      "n_last": 332
+    },
+    "6": {
+      "obs_trace_ratio": 0.941645135256192,
+      "null_q95": 1.0273669197116726,
+      "p": 0.9975062344139651,
+      "n_first": 270,
+      "n_last": 301
+    }
+  },
+  "pairing_audit": {
+    "n_equal": 39,
+    "n_unequal": 123,
+    "rule": "primary uses the better-preserved side only, because index-pairing L_i with R_i is not guaranteed homologous when side counts differ"
+  },
+  "p4b": {
+    "n": 1046,
+    "slope": 1.2111123043782215,
+    "spearman": 0.05588669053546318,
+    "p_perm": 0.47952047952047955,
+    "median_velocity": 2.369325725729966,
+    "early": 15.158326963933261,
+    "late": 15.848236331108327
+  },
+  "p2b_status": "untestable_from_aperture_data",
+  "p2b_reason": "aperture outlines carry no wall thickness, septa, mass or density; neither drag nor static stability is computable, so the amendment's high-/low-stability clause cannot be tested here and no substitute proxy is asserted",
+  "language_gate": "geometry only; no fitness/adaptive claim"
+}

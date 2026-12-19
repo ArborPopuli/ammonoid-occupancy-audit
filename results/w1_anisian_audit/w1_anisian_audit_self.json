@@ -1,0 +1,90 @@
+{
+  "generated_by": "scripts/w1_anisian_audit_self.py",
+  "slice": "Anisian",
+  "n": 96,
+  "alpha": 0.025,
+  "reachability_audit": [
+    {
+      "edge": 24,
+      "N": 70,
+      "absT": 4,
+      "min_achievable_alpha": 0.0035,
+      "k_crit": 0,
+      "state": "TESTABLE"
+    },
+    {
+      "edge": 32,
+      "N": 121,
+      "absT": 2,
+      "min_achievable_alpha": 0.2019,
+      "k_crit": null,
+      "state": "ALPHA-UNREACHABLE"
+    },
+    {
+      "edge": 48,
+      "N": 267,
+      "absT": 8,
+      "min_achievable_alpha": 0.0539,
+      "k_crit": null,
+      "state": "ALPHA-UNREACHABLE"
+    },
+    {
+      "edge": 96,
+      "N": 1069,
+      "absT": 27,
+      "min_achievable_alpha": 0.0858,
+      "k_crit": null,
+      "state": "ALPHA-UNREACHABLE"
+    }
+  ],
+  "n_undefined": 3,
+  "corrected_construction": [
+    {
+      "edge": 24,
+      "N": 70,
+      "absT": 14,
+      "o_top": 0.7143,
+      "null_mean": 0.7504,
+      "q025": 0.5,
+      "gap_real": false,
+      "state": "TESTABLE"
+    },
+    {
+      "edge": 32,
+      "N": 121,
+      "absT": 24,
+      "o_top": 0.3333,
+      "null_mean": 0.5424,
+      "q025": 0.3333,
+      "gap_real": false,
+      "state": "TESTABLE"
+    },
+    {
+      "edge": 48,
+      "N": 267,
+      "absT": 54,
+      "o_top": 0.1852,
+      "null_mean": 0.3023,
+      "q025": 0.1852,
+      "gap_real": false,
+      "state": "TESTABLE"
+    },
+    {
+      "edge": 96,
+      "N": 1069,
+      "absT": 214,
+      "o_top": 0.0654,
+      "null_mean": 0.0854,
+      "q025": 0.0514,
+      "gap_real": false,
+      "state": "TESTABLE"
+    }
+  ],
+  "corrected_detects_gap": false,
+  "conclusions": [
+    "3 of 4 reported resolutions are ALPHA-UNREACHABLE: UNDEFINED, not 'no gap'.",
+    "|T^F| is a clipped global top-k, not f*N, and is not monotone in resolution.",
+    "Correct construction is k=round(f*N) over feasible cells.",
+    "The no-gap conclusion survives the corrected construction."
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "generated_by": "scripts/w1_anisian_first_result.py",
+  "slice": "Middle Triassic (Anisian)",
+  "n_specimens": 96,
+  "n_genera": 56,
+  "source": "westermann_appendixD_example_datasets.csv",
+  "frac": 0.1,
+  "draws": 400,
+  "by_resolution": [
+    {
+      "edge": 12,
+      "N": 19,
+      "occupied": 17,
+      "ii": {
+        "n_T": 0,
+        "o_top": null,
+        "gap": null,
+        "gap_real": false
+      },
+      "iii": {
+        "n_T": 4,
+        "o_top": 1.0,
+        "null": 0.9931,
+        "gap": -0.0069,
+        "gap_real": false
+      }
+    },
+    {
+      "edge": 16,
+      "N": 33,
+      "occupied": 28,
+      "ii": {
+        "n_T": 2,
+        "o_top": 1.0,
+        "null": 0.9325,
+        "gap": -0.0675,
+        "gap_real": false
+      },
+      "iii": {
+        "n_T": 6,
+        "o_top": 1.0,
+        "null": 0.9417,
+        "gap": -0.0583,
+        "gap_real": false
+      }
+    },
+    {
+      "edge": 20,
+      "N": 45,
+      "occupied": 32,
+      "ii": {
+        "n_T": 0,
+        "o_top": null,
+        "gap": null,
+        "gap_real": false
+      },
+      "iii": {
+        "n_T": 6,
+        "o_top": 1.0,
+        "null": 0.8879,
+        "gap": -0.1121,
+        "gap_real": false
+      }
+    },
+    {
+      "edge": 24,
+      "N": 70,
+      "occupied": 42,
+      "ii": {
+        "n_T": 4,
+        "o_top": 1.0,
+        "null": 0.7519,
+        "gap": -0.2481,
+        "gap_real": false
+      },
+      "iii": {
+        "n_T": 8,
+        "o_top": 1.0,
+        "null": 0.7581,
+        "gap": -0.2419,
+        "gap_real": false
+      }
+    },
+    {
+      "edge": 32,
+      "N": 121,
+      "occupied": 52,
+      "ii": {
+        "n_T": 2,
+        "o_top": 0.5,
+        "null": 0.5363,
+        "gap": 0.0363,
+        "gap_real": false
+      },
+      "iii": {
+        "n_T": 10,
+        "o_top": 1.0,
+        "null": 0.5525,
+        "gap": -0.4475,
+        "gap_real": false
+      }
+    },
+    {
+      "edge": 40,
+      "N": 183,
+      "occupied": 64,
+      "ii": {
+        "n_T": 1,
+        "o_top": 1.0,
+        "null": 0.3525,
+        "gap": -0.6475,
+        "gap_real": false
+      },
+      "iii": {
+        "n_T": 12,
+        "o_top": 1.0,
+        "null": 0.4008,
+        "gap": -0.5992,
+        "gap_real": false
+      }
+    },
+    {
+      "edge": 48,
+      "N": 267,
+      "occupied": 69,
+      "ii": {
+        "n_T": 8,
+        "o_top": 0.125,
+        "null": 0.2994,
+        "gap": 0.1744,
+        "gap_real": false
+      },
+      "iii": {
+        "n_T": 14,
+        "o_top": 1.0,
+        "null": 0.3014,
+        "gap": -0.6986,
+        "gap_real": false
+      }
+    },
+    {
+      "edge": 64,
+      "N": 476,
+      "occupied": 78,
+      "ii": {
+        "n_T": 13,
+        "o_top": 0.1538,
+        "null": 0.1823,
+        "gap": 0.0285,
+        "gap_real": false
+      },
+      "iii": {
+        "n_T": 16,
+        "o_top": 1.0,
+        "null": 0.1783,
+        "gap": -0.8217,
+        "gap_real": false
+      }
+    },
+    {
+      "edge": 96,
+      "N": 1069,
+      "occupied": 84,
+      "ii": {
+        "n_T": 27,
+        "o_top": 0.0741,
+        "null": 0.0881,
+        "gap": 0.0141,
+        "gap_real": false
+      },
+      "iii": {
+        "n_T": 16,
+        "o_top": 1.0,
+        "null": 0.088,
+        "gap": -0.912,
+        "gap_real": false
+      }
+    }
+  ],
+  "any_gap_detected": false,
+  "conclusion": "No resolution and no T denominator produces a null-calibrated gap. O_top falls as the grid refines but the null falls faster, so the excess stays <= 0. The apparent emptiness at fine grids is what uniform sampling of 96 specimens already predicts."
+}
